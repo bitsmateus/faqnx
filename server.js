@@ -331,6 +331,16 @@ app.get('/api/img/:id', async (req, res) => {
   }
 });
 
+// Logo, ícones da aba e imagem de compartilhamento de link
+app.use('/assets', express.static(path.join(__dirname, 'assets'), { maxAge: '7d' }));
+app.get(['/privacidade', '/politica-de-privacidade'], (req, res) => {
+  res.sendFile(path.join(__dirname, 'assets', 'privacidade.html'));
+});
+app.get('/favicon.ico', (req, res) => {
+  res.set('Cache-Control', 'public, max-age=604800');
+  res.sendFile(path.join(__dirname, 'assets', 'favicon.ico'));
+});
+
 // Frontend (SPA de página única)
 app.get('*', (req, res) => {
   res.sendFile(path.join(__dirname, 'index.html'));

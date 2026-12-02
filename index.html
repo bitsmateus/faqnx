@@ -4,9 +4,29 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Central de Ajuda — NX Digital</title>
+<meta name="description" content="Central de Ajuda da NX Digital: treinamentos em vídeo e o passo a passo de cada tela da plataforma.">
+<meta name="theme-color" content="#0756ff">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NX Digital">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Central de Ajuda — NX Digital">
+<meta property="og:description" content="Treinamentos em vídeo e o passo a passo de cada tela da NX Digital.">
+<meta property="og:url" content="https://ajuda.nxsystems.com.br/">
+<meta property="og:image" content="https://ajuda.nxsystems.com.br/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Central de Ajuda NX Digital">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Central de Ajuda — NX Digital">
+<meta name="twitter:description" content="Treinamentos em vídeo e o passo a passo de cada tela da NX Digital.">
+<meta name="twitter:image" content="https://ajuda.nxsystems.com.br/assets/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -728,12 +748,618 @@ html.nav-open,body.nav-open{overflow:hidden}
   h2.sec-heading .edit-pencil{margin-left:0;display:inline-flex;margin-top:6px}
 }
 </style>
+<link rel="preload" href="/assets/league-spartan-600.woff2" as="font" type="font/woff2" crossorigin>
+<style id="apTheme">
+@font-face{font-family:'League Spartan';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/league-spartan-600.woff2) format('woff2')}
+/* ═══════════════════════════════════════════════════════════
+   TEMA "AGENTE PRONTO" — escuro, verde, Inter + Instrument Serif
+   Fica DEPOIS do CSS original: só sobrescreve visual.
+   ═══════════════════════════════════════════════════════════ */
+:root{
+  --brand:#0756ff;--brand-dark:#0547d2;--brand-bg:#e7effe;--brand-bd:#bcd4ff;
+  --t1:#0b1220;--t2:#334155;--t3:#64748b;--t4:#6b7789;
+  --bd:#e3e8ef;--bd2:#eef1f6;--bg:#ffffff;--bg2:#f6f8fc;--bg3:#eef1f6;
+  --hh:64px;--r:16px;
+  --sh1:0 1px 2px rgba(11,18,32,.06);--sh2:0 18px 44px rgba(11,18,32,.12);
+  --font:'Inter',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace;
+  --ap-card:#ffffff;--ap-card2:#f6f8fc;--ap-line:#e3e8ef;--ap-line2:#d9dfe8;
+  --ap-ink:#0b1220;--ap-soft:#334155;--ap-mute:#64748b;--ap-dim:#7c8799;
+  --ap-go:#0756ff;--ap-go-ink:#ffffff;--ap-mint:#0756ff;--ap-amber:#e8772a;--ap-sky:#0aa5ec;
+  --ap-serif:'Instrument Serif','Playfair Display',Georgia,'Times New Roman',serif;
+  color-scheme:light;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--t2);font-feature-settings:normal;
+  background-image:radial-gradient(900px 420px at 50% -120px,rgba(7,86,255,.09),transparent 70%);background-repeat:no-repeat}
+::selection{background:rgba(7,86,255,.35);color:#fff}
+:focus-visible{outline:2px solid var(--ap-mint);outline-offset:3px;border-radius:8px}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-thumb{background:#d5dbe4;border-radius:10px;border:2px solid var(--bg)}
+::-webkit-scrollbar-track{background:transparent}
+
+/* palavra em destaque (caixa de seleção verde) */
+.ap-box{position:relative;display:inline-block;font-family:var(--ap-serif);font-style:italic;font-weight:400;letter-spacing:0;color:var(--ap-mint);
+  background:rgba(7,86,255,.1);border:1.5px solid var(--ap-go);padding:.02em .16em .1em;line-height:1.05;margin:0 .05em}
+.ap-box::before,.ap-box::after{content:"";position:absolute;width:.14em;height:.14em;min-width:5px;min-height:5px;background:#fff;border:1.5px solid var(--ap-go)}
+.ap-box::before{left:-.09em;top:-.09em}.ap-box::after{right:-.09em;bottom:-.09em}
+.ap-sf{font-family:var(--ap-serif);font-style:italic;font-weight:400;letter-spacing:0;font-size:1.18em}
+
+/* ═══ TOPO ═══ */
+.hdr{height:var(--hh);background:rgba(255,255,255,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--bd)}
+.hdr-logo{border-right:none;gap:10px}
+.logo-mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(145deg,#3d7bff,#0547d2);color:var(--ap-go-ink);font-size:11.5px;font-weight:800;letter-spacing:-.02em;border:1px solid rgba(255,255,255,.16);box-shadow:0 6px 16px rgba(7,86,255,.22)}
+.logo-name{font-size:15px;font-weight:700;color:var(--t1);letter-spacing:-.02em;white-space:nowrap}
+.logo-name em{font-family:var(--ap-serif);font-style:italic;font-weight:400;font-size:1.18em;letter-spacing:0}
+.logo-sep{color:#c3ccd9}
+.logo-sub{font-size:13px;color:var(--t3)}
+.hdr-search{height:38px;border-radius:999px;background:#ffffff;border:1px solid var(--ap-line2);padding:0 14px}
+.hdr-search:hover{background:#ffffff;border-color:#c3ccd9}
+.hdr-search:focus-within{background:#ffffff;border-color:var(--ap-go);box-shadow:0 0 0 4px rgba(7,86,255,.14)}
+.hdr-search svg{color:var(--t3)}
+.hdr-search input{color:var(--t1)}
+.hdr-search input::placeholder{color:var(--ap-dim)}
+.kbd{background:#ffffff;border-color:var(--ap-line2);color:var(--t3);border-radius:6px}
+.hdr-nav{gap:8px}
+.hdr-nav a{height:34px;padding:0 14px;border-radius:999px;background:#ffffff;border:1px solid var(--ap-line2);font-size:13px;font-weight:600;color:var(--t1);transition:background .15s,border-color .15s}
+.hdr-nav a:hover{background:#f3f6fb;border-color:#c3ccd9;color:var(--t1)}
+.lnk-treinamentos{background:linear-gradient(180deg,#3d7bff,#0756ff)!important;color:var(--ap-go-ink)!important;border-color:transparent!important;padding:0 16px!important;font-size:13px!important;font-weight:700!important;box-shadow:0 8px 22px rgba(7,86,255,.22)!important}
+.lnk-treinamentos:hover{background:linear-gradient(180deg,#5a8fff,#0a4fe6)!important;color:var(--ap-go-ink)!important}
+.btn-admin{font-size:13px;color:var(--t3)!important;border:1px solid var(--ap-line2)!important;padding:0 13px!important;border-radius:999px}
+.btn-admin:hover{color:var(--ap-mint)!important;border-color:var(--ap-go)!important;background:rgba(7,86,255,.08)!important}
+.hdr-burger,.hdr-searchbtn,.hdr-search-close{color:var(--t1)}
+
+/* ═══ MENU LATERAL ═══ */
+.sidebar{background:var(--bg);border-right:1px solid var(--bd)}
+.sidebar::-webkit-scrollbar-thumb{background:#d5dbe4}
+.sb-group{font-size:11px;font-weight:700;letter-spacing:.16em;color:var(--ap-dim)}
+.sb-item{color:var(--t2);border-radius:0 12px 12px 0}
+.sb-item:hover{color:var(--t1);background:#f3f6fb}
+.sb-item.active{color:var(--ap-mint);border-left-color:var(--ap-go);background:rgba(7,86,255,.08)}
+.sb-item.active .sb-ic,.sb-sub-item.active .sb-ic,.sb-item.active svg{color:var(--ap-mint)}
+.sb-ic{color:var(--t4)}
+.sb-sub.open::before{background:var(--ap-line2)}
+.sb-sub-item{color:var(--t3);border-radius:0 12px 12px 0}
+.sb-sub-item:hover{color:var(--t1);background:#f3f6fb}
+.sb-sub-item.active{color:var(--ap-mint);border-left-color:var(--ap-go);background:rgba(7,86,255,.08)}
+.sb-footer{border-top-color:var(--bd);color:var(--ap-dim)}
+.sb-footer a:hover{color:var(--ap-mint)}
+.sb-treinos{border-bottom-color:var(--bd)}
+.sb-treinos .sb-group{color:var(--ap-mint)}
+.sb-cta{border:1px solid var(--ap-line);border-radius:20px;background:linear-gradient(135deg,#f3f7ff,#ffffff 70%,rgba(7,86,255,.08))}
+.sb-cta:hover{border-color:#b9cdf7;box-shadow:none}
+.sb-cta.active{border-color:var(--ap-go);box-shadow:0 0 0 4px rgba(7,86,255,.08)}
+.sb-cta-ic{width:30px;height:30px;border-radius:10px;background:linear-gradient(145deg,#3d7bff,#0547d2);color:#fff;border:1px solid rgba(255,255,255,.16)}
+.sb-cta-t{color:var(--t1);font-weight:700;letter-spacing:-.02em}
+.sb-cta-sub{color:var(--t3)}
+.sb-cta-prog b{color:var(--ap-mint)}
+.sb-actions{background:#ffffff;box-shadow:-10px 0 10px -4px #ffffff}
+.sb-act{color:var(--t2)}
+.sb-act:hover{background:#eef1f6}
+.sb-addmenu,.cb-add{border-color:var(--ap-go);color:var(--ap-mint);background:rgba(7,86,255,.07)}
+.sb-addmenu:hover,.cb-add:hover{background:var(--ap-go);color:var(--ap-go-ink)}
+.sb-mod{color:var(--ap-dim);letter-spacing:.14em}
+.sb-lesson{color:var(--t3)}
+.sb-lesson:hover{color:var(--t1);background:#f3f6fb}
+.sb-lesson.active{color:var(--ap-mint);border-left-color:var(--ap-go);background:rgba(7,86,255,.08)}
+.sb-tick{border-color:#c3ccd9}
+.sb-lesson.done .sb-tick{background:var(--ap-go);border-color:var(--ap-go);color:var(--ap-go-ink)}
+.sb-backdrop{background:rgba(11,18,32,.18)}
+
+/* ═══ TEXTO DOS ARTIGOS ═══ */
+.content{padding-top:54px}
+.eyebrow{font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ap-mint);margin-bottom:14px}
+.page-title{font-size:clamp(30px,4.2vw,44px);font-weight:800;letter-spacing:-.05em;line-height:1.07;color:var(--t1);gap:16px;margin-bottom:18px}
+.page-title .ti{width:46px;height:46px;border-radius:14px;background:#eef4ff;border:1px solid var(--ap-line2);color:var(--ap-mint);margin-top:0;box-shadow:inset 0 0 0 1px rgba(7,86,255,.12)}
+.page-title .ti svg{width:22px;height:22px}
+.page-lead,.intro-desc{color:var(--t3);font-size:17px;line-height:1.65}
+.intro-desc strong{color:var(--t1)}
+.sec-heading,h2.sh{font-size:clamp(22px,2.6vw,27px);font-weight:700;letter-spacing:-.04em;color:var(--t1);line-height:1.15}
+h3.sh3{color:var(--t1);letter-spacing:-.03em}
+hr.div{border-top-color:var(--bd)}
+.content-body p,.acc-body p,p.prose{color:var(--t2)}
+.content-body,.acc-body{color:var(--t2)}
+.content-body h3,.acc-body h3,.content-body h2:not(.sec-heading),.acc-body h2{color:var(--t1);letter-spacing:-.03em;font-weight:700}
+.content-body strong,.acc-body strong{color:var(--t1);font-weight:700}
+.content-body li::marker{color:var(--ap-mint)}
+.content-body ol li::marker{font-weight:700}
+.content-body code,.acc-body code,code.ic{font-family:var(--mono);font-size:.86em;padding:1px 6px;border-radius:7px;background:#eef1f6;border:1px solid var(--ap-line2);color:#0b1220;font-weight:500}
+.content-body pre,.acc-body pre{background:#f6f8fc;border:1px solid var(--bd);border-radius:12px;color:#1e293b}
+.content-body pre code,.acc-body pre code{background:none;border:0;color:inherit}
+.content-body table,.acc-body table{border:1px solid var(--bd);border-radius:12px;background:#ffffff;border-collapse:separate;border-spacing:0;overflow:hidden}
+.content-body th,.acc-body th{background:#f6f8fc;color:var(--t3);border:none;border-bottom:1px solid var(--bd);font-size:11.5px;letter-spacing:.06em}
+.content-body td,.acc-body td{border:none;border-bottom:1px solid var(--bd);color:var(--t2)}
+.content-body td:first-child{color:var(--t1);font-weight:600}
+.content-body a:not(.btn),.acc-body a:not(.btn){color:var(--ap-mint);text-decoration:underline;text-underline-offset:3px}
+.content-body a:hover,.acc-body a:hover{color:#0547d2}
+.content-body blockquote,.acc-body blockquote{border-left:3px solid var(--ap-go);background:rgba(7,86,255,.07);color:var(--t2);border-radius:0 14px 14px 0}
+.content-body img,.acc-body img{border:1px solid var(--ap-line2);border-radius:14px;box-shadow:0 18px 44px rgba(11,18,32,.1)}
+.video-embed{border:1px solid var(--ap-line2);border-radius:20px;box-shadow:0 24px 60px rgba(11,18,32,.12)}
+
+/* caixas de dica */
+.hint{border-radius:16px;color:var(--t2)}
+.hint-info{--h-bg:rgba(70,160,220,.07);--h-bd:rgba(70,160,220,.28);--h-fg:#0369a1}
+.hint-warn{--h-bg:rgba(255,159,90,.07);--h-bd:rgba(255,159,90,.3);--h-fg:#b45309}
+.hint-danger{--h-bg:rgba(255,95,95,.07);--h-bd:rgba(255,95,95,.3);--h-fg:#b91c1c}
+.hint-ok{--h-bg:rgba(7,86,255,.07);--h-bd:rgba(7,86,255,.28);--h-fg:var(--ap-mint)}
+
+.content-body [style*="color: rgb(92, 103, 242)"],.content-body [style*="color: rgb(90, 100, 242)"],
+.lesson-body [style*="color: rgb(92, 103, 242)"],.lesson-body [style*="color: rgb(90, 100, 242)"]{color:var(--ap-mint)!important}
+.content-body a[style],.lesson-body a[style]{color:var(--ap-mint)!important}
+
+/* índice da direita */
+.rp-title{color:var(--ap-dim);letter-spacing:.16em;font-weight:700}
+.rp-link{color:var(--t3);border-left-color:var(--bd)}
+.rp-link:hover{color:var(--t1);border-left-color:#c3ccd9}
+.rp-link.active{color:var(--ap-mint);border-left-color:var(--ap-go)}
+.rp-div{border-top-color:var(--bd)}
+.toc-m{background:var(--ap-card);border-color:var(--bd);border-radius:16px}
+.toc-m summary{color:var(--t1)}
+.toc-m a{color:var(--t3);border-top-color:var(--bd)}
+
+/* busca */
+.sdrop{background:#ffffff;border:1px solid var(--ap-line2);border-radius:18px;box-shadow:0 24px 60px rgba(11,18,32,.14)}
+.sd-hdr{color:var(--ap-dim);border-bottom-color:var(--bd);letter-spacing:.06em}
+.sd-item{border-bottom-color:var(--bd)}
+.sd-item:hover{background:#f6f8fc}
+.sd-q{color:var(--t1)}
+.sd-cat{color:var(--t4)}
+.sd-empty{color:var(--t3)}
+mark{background:rgba(7,86,255,.2);color:var(--ap-mint)}
+
+/* bloco de boas-vindas da central */
+.intro-card{background:var(--ap-card);border:1px solid var(--ap-line);border-radius:18px;padding:18px}
+.intro-card-icon{width:44px;height:44px;border-radius:14px;background:#eef4ff;border:1px solid var(--ap-line2);color:var(--ap-mint);margin-bottom:16px}
+.intro-card-title{color:var(--t1);font-size:15px;letter-spacing:-.02em}
+.intro-card-body{color:var(--t3)}
+.intro-how-title{color:var(--t1);letter-spacing:-.02em}
+.intro-tag{background:#eef1f6;border:1px solid var(--ap-line2);color:#0b1220;border-radius:99px;padding:2px 10px}
+
+/* "esta página foi útil?" */
+.fb-row{border:1px solid var(--ap-line2);border-radius:22px;padding:22px 24px;background:linear-gradient(135deg,#f3f7ff,#ffffff 70%,rgba(7,86,255,.08))}
+.fb-label{color:var(--t1);letter-spacing:-.02em;font-size:16px}
+.fb-btn{height:36px;padding:0 16px;border-radius:999px;background:#f3f6fb;border:1px solid var(--ap-line2);color:var(--t1);font-weight:700;font-size:13px}
+.fb-btn:hover,.fb-btn.sel{background:var(--ap-go);border-color:var(--ap-go);color:var(--ap-go-ink)}
+
+/* ═══ ADMIN (modais, formulários, editor) ═══ */
+.overlay{background:rgba(11,18,32,.45);backdrop-filter:blur(4px)}
+.modal,.login-box{background:#ffffff;border:1px solid var(--ap-line2);border-radius:22px;box-shadow:0 30px 80px rgba(11,18,32,.18)}
+.modal-hdr,.modal-footer{border-color:var(--bd)}
+.modal-hdr h2,.login-box h2{color:var(--t1);letter-spacing:-.02em}
+.modal-close{color:var(--t3)}.modal-close:hover{color:#fff}
+.form-label{color:var(--t2)}
+.form-hint{color:var(--t4)}
+.form-input,.form-select,.form-textarea{background:#ffffff;border:1.5px solid var(--ap-line2);color:var(--t1);border-radius:12px}
+.form-input:focus,.form-select:focus,.form-textarea:focus{border-color:var(--ap-go);box-shadow:0 0 0 4px rgba(7,86,255,.14)}
+.form-input::placeholder,.form-textarea::placeholder{color:var(--ap-dim)}
+.btn{border-radius:999px;font-weight:700}
+.btn-primary,.btn-done{background:linear-gradient(180deg,#3d7bff,#0756ff);color:var(--ap-go-ink);box-shadow:0 8px 22px rgba(7,86,255,.22)}
+.btn-primary:hover,.btn-done:hover{background:linear-gradient(180deg,#5a8fff,#0a4fe6)}
+.btn-secondary,.btn-undone{background:#f3f6fb;color:var(--t1);border:1px solid var(--ap-line2)}
+.btn-secondary:hover,.btn-undone:hover{background:#e8eef7}
+.btn-danger{background:rgba(255,95,95,.08);color:#b91c1c;border:1px solid rgba(255,95,95,.3)}
+.btn-danger:hover{background:rgba(255,95,95,.16)}
+.admin-tabs{border-bottom-color:var(--bd)}
+.admin-tab{color:var(--t3)}
+.admin-tab.active{color:var(--ap-mint);border-bottom-color:var(--ap-go)}
+.admin-faq-item,.admin-sec-item{border-color:var(--ap-line);background:var(--ap-card);border-radius:14px}
+.admin-faq-q,.admin-sec-name{color:var(--t1)}
+.admin-faq-sec,.admin-sec-id{color:var(--t4)}
+.login-box p{color:var(--t3)}
+.login-err{color:#b91c1c}
+.toast{left:50%;right:auto;bottom:78px;transform:translate(-50%,20px);background:#fff;color:#0a0f12;border-radius:999px;font-weight:700;padding:12px 18px}
+.toast.show{transform:translate(-50%,0)}
+.rte-wrap{border-color:var(--ap-line2);background:#ffffff;border-radius:14px}
+.rte-toolbar{background:#f6f8fc;border-bottom-color:var(--bd)}
+.rte-btn{color:var(--t2)}
+.rte-btn:hover{background:#eef1f6;border-color:var(--ap-line2)}
+.rte-btn.on,.rte-tab button.on{background:rgba(7,86,255,.1);border-color:var(--ap-go);color:var(--ap-mint)}
+.rte-sep{background:var(--ap-line2)}
+.rte-select{background:#ffffff;border-color:var(--ap-line2);color:var(--t2)}
+.rte-area{color:var(--t2)}
+.rte-area strong,.rte-area h2,.rte-area h3{color:var(--t1)}
+.rte-area a{color:var(--ap-mint)}
+.rte-area code,.rte-area pre{background:#eef1f6;border-color:var(--ap-line2);color:#0b1220}
+.rte-area blockquote{border-left-color:var(--ap-go);background:rgba(7,86,255,.07)}
+.rte-source{background:#f6f8fc;color:#1e293b}
+.rte-pop{background:#ffffff;border-color:var(--ap-line2);border-radius:16px;box-shadow:0 24px 60px rgba(11,18,32,.14)}
+.rte-pop h4{color:var(--t1)}
+.rte-tab button{background:#ffffff;border-color:var(--ap-line2);color:var(--t2)}
+.admin-edit-bar{margin:0 0 24px}
+.edit-pencil{background:#ffffff;border:1px solid var(--ap-line2);color:var(--t2);border-radius:999px;padding:5px 12px;font-weight:600}
+.edit-pencil:hover{border-color:var(--ap-go);color:var(--ap-mint);background:rgba(7,86,255,.08)}
+.admin-badge{background:var(--ap-go);color:var(--ap-go-ink);font-weight:700}
+.cb-mod{border-color:var(--ap-line);border-radius:14px;background:var(--ap-card)}
+.cb-mod-hdr{background:#f6f8fc;border-bottom-color:var(--bd)}
+.cb-mod-hdr input{color:var(--t1)}
+.cb-mod-hdr input:focus{background:#ffffff;border-color:var(--ap-go)}
+.cb-row{border-bottom-color:var(--bd);color:var(--t2)}
+.cb-row-sub,.cb-empty{color:var(--t4)}
+.cb-btn{background:#ffffff;border-color:var(--ap-line2);color:var(--t2)}
+.cb-btn:hover:not(:disabled){border-color:var(--ap-go);background:rgba(7,86,255,.08)}
+
+/* ═══ PEÇAS DE TREINAMENTO ANTIGAS (página do curso, playlist, faixas) ═══ */
+.tr-bar{height:9px;background:#eef1f6;border:1px solid var(--bd)}
+.tr-bar span{background:linear-gradient(90deg,var(--ap-go),var(--ap-mint))!important}
+.tr-pct{color:var(--t3)}
+.tr-crumb{color:var(--ap-dim)}
+.tr-crumb a{color:var(--t3)}.tr-crumb a:hover{color:var(--ap-mint)}
+.tr-count{color:var(--t3)}
+.tr-mod-name,.tr-learn-t,.mat-title{color:var(--ap-mint);letter-spacing:.16em}
+.tr-lessons{border-color:var(--ap-line);border-radius:18px;background:var(--ap-card)}
+.tr-lesson{background:transparent;border-bottom-color:var(--bd)}
+.tr-lesson:hover{background:var(--ap-card2)}
+.tr-tick{border-color:#c3ccd9;border-radius:7px}
+.tr-lesson.done .tr-tick{background:var(--ap-go);border-color:var(--ap-go);color:var(--ap-go-ink)}
+.tr-lesson-n{color:var(--ap-dim)}
+.tr-lesson-t{color:var(--t1)}
+.tr-lesson.done .tr-lesson-t{color:var(--ap-dim);text-decoration:line-through;text-decoration-color:#c3ccd9}
+.tr-dur{color:var(--t4)}
+.tr-chip{background:#f3f6fb;border:1px solid var(--ap-line2);color:var(--t2);letter-spacing:.14em}
+.tr-learn,.tr-note{background:var(--ap-card);border-color:var(--ap-line);border-radius:20px}
+.tr-learn li{color:var(--t2)}
+.tr-learn li::before{color:var(--ap-mint)}
+.tr-note{color:var(--t2);border-left:1px solid var(--ap-line)}
+.tr-note b{color:var(--t1)}
+.tr-banner{border-color:var(--ap-line2);border-radius:24px}
+.tr-empty{border-color:var(--ap-line2);color:var(--t3);border-radius:20px}
+.home-hero{background:linear-gradient(135deg,#f3f7ff,#ffffff 70%,rgba(7,86,255,.08));border:1px solid var(--ap-line2);border-radius:24px;padding:26px 26px 24px}
+.hh-lbl{color:var(--ap-mint);letter-spacing:.16em}
+.hh-title{color:var(--t1);font-size:clamp(24px,3vw,30px);font-weight:800;letter-spacing:-.045em}
+.hh-sub{color:var(--t3)}
+.hh-resume{border-radius:999px;background:linear-gradient(180deg,#3d7bff,#0756ff);color:var(--ap-go-ink);font-weight:800;box-shadow:0 10px 26px rgba(7,86,255,.28)}
+.hh-resume:hover{background:linear-gradient(180deg,#5a8fff,#0a4fe6)}
+.hh-grid{grid-template-columns:1fr;gap:14px}
+.hh-all{color:var(--ap-mint)}
+.hh-empty{color:var(--t3)}
+.mat-list{background:var(--ap-card);border:1px solid var(--ap-line);border-radius:20px;padding:8px 0 10px}
+.mat-item{color:var(--t1);font-weight:600}
+.mat-item:hover{background:var(--ap-card2);color:var(--ap-mint)}
+.tr-actions{border-top-color:var(--bd)}
+.tr-done-count{color:var(--t4)}
+.tr-nav-btn{background:var(--ap-card);border-color:var(--ap-line);border-radius:18px;padding:18px 20px}
+.tr-nav-btn:hover{border-color:#b9cdf7;background:var(--ap-card2)}
+.tr-nav-lbl{color:var(--ap-dim);letter-spacing:.14em;font-weight:700;font-size:10.5px;text-transform:uppercase}
+.tr-nav-t{color:var(--t1);font-weight:700}
+.lesson-title{color:var(--t1)}
+.lesson-meta{color:var(--t4)}
+.lesson-body{color:var(--t2);font-size:16px;line-height:1.7}
+.lesson-body h2,.lesson-body h3,.lesson-body strong{color:var(--t1)}
+.lesson-body h2{font-weight:700;letter-spacing:-.04em;font-size:22px}
+.lesson-body a{color:var(--ap-mint)}
+.lesson-body code{background:#eef1f6;border:1px solid var(--ap-line2);color:#0b1220;border-radius:7px;font-family:var(--mono)}
+.lesson-body pre{background:#f6f8fc;border-color:var(--bd);border-radius:12px}
+.lesson-body th{background:#f6f8fc;color:var(--t3);border-color:var(--bd)}
+.lesson-body td{border-color:var(--bd)}
+.lesson-body blockquote{border-left-color:var(--ap-go);background:rgba(7,86,255,.07)}
+.lesson-body li::marker{color:var(--ap-mint);font-weight:700}
+.lesson-body img{border-color:var(--ap-line2);border-radius:14px}
+
+/* playlist (lista de todas as aulas) */
+.pl{background:var(--ap-card);border:1px solid var(--ap-line);border-radius:22px}
+.pl-course{border-bottom-color:var(--bd)}
+.pl-chdr{background:#f6f8fc}
+.pl-course.current .pl-chdr{background:#eaf1ff}
+.pl-cname{color:var(--t1)}
+.pl-cprog{color:var(--t4)}
+.pl-mod{background:transparent;color:var(--ap-dim);letter-spacing:.14em}
+.pl-item:hover{background:var(--ap-card2)}
+.pl-item.active{background:rgba(7,86,255,.08);border-left-color:var(--ap-go)}
+.pl-tick{border-color:#c3ccd9;border-radius:6px}
+.pl-item.done .pl-tick{background:var(--ap-go);border-color:var(--ap-go);color:var(--ap-go-ink)}
+.pl-item.active .pl-tick{border-color:var(--ap-go);color:var(--ap-mint)}
+.pl-tx{color:var(--t2)}
+.pl-item.active .pl-tx{color:var(--ap-mint)}
+.pl-item.done .pl-tx{color:var(--ap-dim)}
+.pl-dur{color:var(--t4)}
+.pl-foot{background:#f6f8fc;border-top-color:var(--bd);color:var(--t4)}
+.pl-toggle{background:#f6f8fc;color:var(--t1)}
+
+/* ═══════════════════════════════════════════════════════════
+   TELAS NO FORMATO "ÁREA DO ALUNO" (sem menu lateral)
+   ═══════════════════════════════════════════════════════════ */
+@media(min-width:901px){
+  body.ap-full .sidebar{display:none}
+  body.ap-full .main{margin-left:0}
+  body.ap-full .hdr{padding:0 max(8px,calc((100vw - 1144px)/2))}
+  body.ap-full .hdr-logo{width:auto;padding:0 14px}
+}
+body.ap-full .content{max-width:1144px!important;margin:0 auto;padding:0 22px 0}
+body.ap-full .content.player-mode{max-width:904px!important}
+
+/* capa da home */
+.ap-home{padding:58px 0 24px;text-align:center}
+.ap-badge{display:inline-flex;align-items:center;gap:8px;height:34px;padding:0 16px;border-radius:999px;background:#f3f6fb;border:1px solid var(--ap-line2);font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--ap-soft);text-transform:uppercase;box-shadow:0 0 0 4px rgba(7,86,255,.05)}
+.ap-badge svg{color:var(--ap-mint);width:14px;height:14px}
+.ap-hero-t{margin:26px auto 0;max-width:980px;font-size:clamp(38px,6.4vw,72px);line-height:1.06;font-weight:800;letter-spacing:-.055em;color:var(--ap-ink)}
+.ap-hero-t .ap-box{font-size:1.06em;padding:.02em .14em .08em}
+.ap-hero-sub{margin:22px auto 0;max-width:580px;color:var(--ap-mute);font-size:19px;line-height:1.55}
+.ap-acts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.ap-prog{max-width:520px;margin:38px auto 0;text-align:left}
+.ap-prog-l{display:flex;justify-content:space-between;font-size:14px;color:var(--ap-soft);margin-bottom:10px}
+.ap-prog-l b{color:var(--ap-ink);font-weight:700}
+.ap-bar{height:9px;border-radius:99px;background:#eef1f6;border:1px solid var(--ap-line);overflow:hidden}
+.ap-bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--ap-go),var(--ap-mint));transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.ap-home .admin-edit-bar{justify-content:center;margin:30px 0 0}
+.ap-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:40px;text-align:left}
+.ap-sec-t{margin:78px 0 0;font-size:clamp(30px,4vw,42px);font-weight:800;letter-spacing:-.045em;line-height:1.1;color:var(--ap-ink)}
+.ap-sec-t+.ap-grid{margin-top:32px}
+.ap-sec-sub{margin:14px auto 0;max-width:520px;color:var(--ap-mute);font-size:16px}
+
+/* botões */
+.ap-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 24px;border:0;border-radius:99px;background:linear-gradient(180deg,#3d7bff,#0756ff);color:var(--ap-go-ink);font-family:var(--font);font-size:15px;font-weight:800;line-height:1.3;box-shadow:0 10px 26px rgba(7,86,255,.28);cursor:pointer;transition:transform .15s,box-shadow .15s;max-width:100%;text-align:center}
+.ap-cta:hover{transform:translateY(-1px);box-shadow:0 14px 30px rgba(7,86,255,.36)}
+.ap-cta[aria-pressed=true]{background:#eef4ff;color:var(--ap-mint);box-shadow:inset 0 0 0 1.5px var(--ap-go)}
+.ap-pbtn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:48px;padding:0 22px;border-radius:999px;background:#ffffff;border:1px solid var(--ap-line2);font-family:var(--font);font-size:14px;font-weight:700;color:var(--ap-ink);cursor:pointer;transition:background .15s,border-color .15s;white-space:nowrap}
+.ap-pbtn:hover{background:#f3f6fb;border-color:#c3ccd9}
+.ap-pbtn.sm{min-height:34px;padding:0 14px;font-size:13px;font-weight:600}
+
+/* card de treinamento */
+.ap-lcard{position:relative;display:flex;gap:18px;width:100%;padding:14px;border-radius:26px;background:linear-gradient(180deg,#ffffff,#ffffff);border:1px solid var(--ap-line);text-align:left;font-family:var(--font);color:inherit;cursor:pointer;transition:transform .2s,border-color .2s,background .2s}
+.ap-lcard:hover{transform:translateY(-2px);border-color:#b9cdf7}
+.ap-lcard.feat{background:linear-gradient(135deg,rgba(255,159,90,.12),#ffffff 55%);border-color:rgba(255,159,90,.4)}
+.ap-lcard.feat:hover{border-color:rgba(255,159,90,.75)}
+.ap-lcard.feat .ap-eyebrow{color:var(--ap-amber)}
+.ap-lc-body{display:flex;flex-direction:column;justify-content:center;gap:2px;padding:8px 8px 8px 0;min-width:0;flex:1}
+.ap-eyebrow{font-size:11.5px;font-weight:700;letter-spacing:.16em;color:var(--ap-mint);text-transform:uppercase}
+.ap-lc-body h3{margin:6px 0 0;font-size:23px;line-height:1.14;font-weight:700;letter-spacing:-.04em;color:var(--ap-ink)}
+.ap-lc-body p{margin:8px 0 0;color:var(--ap-mute);font-size:14.5px;line-height:1.5}
+.ap-lc-prog{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:12px;font-weight:600;color:var(--ap-soft)}
+.ap-lc-prog .ap-bar{flex:1;height:6px}
+.ap-btn-s{align-self:flex-start;margin-top:16px;display:inline-flex;gap:6px;align-items:center;height:36px;padding:0 16px;border-radius:999px;background:#f3f6fb;border:1px solid var(--ap-line2);font-size:13px;font-weight:700;color:var(--ap-ink);transition:background .15s}
+.ap-lcard:hover .ap-btn-s{background:#e8eef7}
+.ap-lcard.feat .ap-btn-s{background:linear-gradient(180deg,#ffb27b,#f28a3d);border-color:transparent;color:#2a1304;box-shadow:0 8px 22px rgba(255,159,90,.28)}
+.ap-lcard.done::after{content:"";position:absolute;right:16px;top:16px;width:26px;height:26px;border-radius:99px;background:var(--ap-go) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/16px no-repeat}
+
+/* capa gerada do card */
+.ap-cover{position:relative;flex:0 0 140px;width:140px;height:210px;border-radius:18px;overflow:hidden;padding:12px 10px;text-align:center;
+  background:radial-gradient(120px 90px at 50% 100%,rgba(7,86,255,.30),transparent 70%),linear-gradient(180deg,#0c1a15,#050a08);border:1px solid #17302a}
+.ap-cover.img{background-size:cover;background-position:center;padding:0}
+.ap-cover.v-a{background:radial-gradient(120px 90px at 50% 100%,rgba(255,159,90,.32),transparent 70%),linear-gradient(180deg,#1c120a,#080504);border-color:#3b2615}
+.ap-cover.v-t{background:radial-gradient(120px 90px at 50% 100%,rgba(70,160,220,.28),transparent 70%),linear-gradient(180deg,#0a141b,#05090c);border-color:#17303d}
+.ap-cpill{display:inline-block;padding:2px 9px;border-radius:99px;background:#ffffff;border:1px solid #d3e0fb;font-size:7.5px;font-weight:700;letter-spacing:.14em;color:var(--ap-soft)}
+.ap-ctitle{margin-top:11px;font-size:13.5px;line-height:1.12;font-weight:800;letter-spacing:-.04em;color:#fff;text-transform:uppercase;overflow-wrap:anywhere}
+.ap-ctitle .ap-box{margin-top:6px;font-size:19px;color:var(--ap-mint);text-transform:none}
+.v-a .ap-box{color:#b45309;border-color:var(--ap-amber);background:rgba(255,159,90,.1)}
+.v-a .ap-box::before,.v-a .ap-box::after{border-color:var(--ap-amber)}
+.v-t .ap-box{color:#0878b3;border-color:var(--ap-sky);background:rgba(70,160,220,.1)}
+.v-t .ap-box::before,.v-t .ap-box::after{border-color:var(--ap-sky)}
+.ap-tiles{position:absolute;left:0;right:0;bottom:14px;height:78px}
+.ap-tile{position:absolute;display:flex;align-items:center;justify-content:center;border-radius:14px;color:#fff;border:1px solid rgba(255,255,255,.16);box-shadow:0 10px 22px rgba(11,18,32,.12)}
+.ap-tile svg{width:18px;height:18px;stroke-width:1.8}
+.ap-tile.t1{left:50%;bottom:0;width:58px;height:58px;margin-left:-29px;border-radius:17px;background:linear-gradient(145deg,#3d7bff,#0547d2);z-index:2}
+.ap-tile.t1 svg{width:26px;height:26px}
+.ap-tile.t2{left:12px;bottom:12px;width:38px;height:38px;transform:rotate(-11deg);background:linear-gradient(145deg,#1d3d33,#10241d)}
+.ap-tile.t3{right:12px;bottom:20px;width:38px;height:38px;transform:rotate(12deg);background:linear-gradient(145deg,#233a44,#121f26)}
+.v-a .ap-tile.t1{background:linear-gradient(145deg,#ffb27b,#d9691f)}
+.v-a .ap-tile.t2,.v-a .ap-tile.t3{background:linear-gradient(145deg,#3d2a1b,#241810)}
+.v-t .ap-tile.t1{background:linear-gradient(145deg,#5fb8ee,#1f6ea5)}
+
+/* caixa "ficou com dúvida?" */
+.ap-help{display:flex;gap:16px;align-items:center;text-align:left;margin:46px 0 0;padding:22px 24px;border-radius:22px;border:1px solid var(--ap-line2);background:linear-gradient(135deg,#f3f7ff,#ffffff 70%,rgba(7,86,255,.08))}
+.ap-hi{flex:0 0 52px;height:52px;border-radius:16px;background:#eef4ff;border:1px solid var(--ap-line2);display:flex;align-items:center;justify-content:center;color:var(--ap-mint)}
+.ap-hi svg{width:24px;height:24px}
+.ap-help-tx{flex:1;min-width:0}
+.ap-help-tx b{font-size:16px;color:var(--ap-ink)}
+.ap-help-tx p{margin:4px 0 0;color:var(--ap-mute);font-size:15px;line-height:1.5}
+.ap-help-tx p b{font-size:inherit}
+.ap-ft{border-top:1px solid var(--ap-line);margin-top:56px;padding:34px 22px;text-align:center;color:var(--ap-dim);font-size:13px}
+.ap-ft a{text-decoration:underline;text-underline-offset:3px}
+.ap-ft a:hover{color:var(--ap-soft)}
+
+/* página da aula */
+.ap-lp{max-width:860px;margin:0 auto;padding:40px 0 10px}
+.ap-topnav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.ap-topnav .ap-count{font-size:13px;font-weight:600;color:var(--ap-mute)}
+.ap-lhero{text-align:center;margin-top:34px}
+.ap-lpill{display:inline-flex;align-items:center;height:30px;padding:0 15px;border-radius:99px;background:#f3f6fb;border:1px solid var(--ap-line2);font-size:11.5px;font-weight:700;letter-spacing:.16em;color:var(--ap-soft);text-transform:uppercase}
+.ap-lhero h1{margin:22px auto 0;max-width:780px;font-size:clamp(32px,5.2vw,52px);line-height:1.07;font-weight:800;letter-spacing:-.05em;color:var(--ap-ink)}
+.ap-lhero h1 .ap-box{font-size:1.04em}
+.ap-lhero p{margin:18px auto 0;max-width:560px;color:var(--ap-mute);font-size:18px;line-height:1.55}
+.ap-video{margin:40px 0 0;border-radius:24px;border:1px solid var(--ap-line2);overflow:hidden;background:radial-gradient(520px 260px at 50% 0,rgba(7,86,255,.16),transparent 70%),linear-gradient(180deg,#f3f7ff,#ffffff);box-shadow:0 24px 60px rgba(11,18,32,.12)}
+.ap-video .video-embed{margin:0;max-width:100%;border:0;border-radius:0;box-shadow:none}
+.ap-lp .admin-edit-bar{justify-content:center;margin:26px 0 0}
+.ap-leadcard{margin-top:34px;padding:26px 28px;border-radius:20px;background:var(--ap-card);border:1px solid var(--ap-line);text-align:left}
+.ap-leadcard>:first-child{margin-top:0}.ap-leadcard>:last-child{margin-bottom:0}
+.ap-lp .mat-list{margin-top:18px}
+.ap-finish{margin-top:56px;display:flex;align-items:center;justify-content:space-between;gap:22px;padding:24px 26px;border-radius:22px;background:linear-gradient(135deg,#f3f7ff,#ffffff 70%,rgba(7,86,255,.1));border:1px solid var(--ap-line2);text-align:left}
+.ap-finish b{font-size:19px;letter-spacing:-.03em;color:var(--ap-ink)}
+.ap-finish p{margin:4px 0 0;color:var(--ap-mute);font-size:14.5px}
+.ap-finish-acts{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.ap-pn{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.ap-pn-a{display:block;width:100%;padding:18px 20px;border-radius:18px;background:var(--ap-card);border:1px solid var(--ap-line);text-align:left;font-family:var(--font);color:inherit;cursor:pointer;transition:border-color .15s,background .15s}
+.ap-pn-a:hover{border-color:#b9cdf7;background:var(--ap-card2)}
+.ap-pn-a small{display:block;font-size:10.5px;letter-spacing:.14em;color:var(--ap-dim);font-weight:700;text-transform:uppercase}
+.ap-pn-a b{display:block;margin-top:5px;font-size:15.5px;line-height:1.25;letter-spacing:-.02em;color:var(--ap-ink)}
+.ap-pn-a.nx{text-align:right}
+.ap-pn-a.empty{visibility:hidden}
+.ap-lp .pl{position:static;max-height:none;margin-top:18px}
+.ap-lp .pl-toggle{display:block;width:100%;padding:16px 20px;border:none;font-family:var(--font);font-size:14px;font-weight:700;cursor:pointer;text-align:left}
+.ap-lp .pl-scroll{max-height:60vh}
+.ap-lp .pl.closed .pl-scroll,.ap-lp .pl.closed .pl-foot{display:none}
+
+@media(max-width:860px){
+  .ap-grid{grid-template-columns:1fr}
+  .ap-finish{flex-direction:column;align-items:stretch}
+  .ap-finish-acts{justify-content:stretch}
+  .ap-finish .ap-cta{width:100%}
+}
+@media(max-width:900px){
+  .hdr-nav a{height:32px;padding:0 11px}
+  .ap-home{padding-top:40px}
+  .ap-lp{padding-top:24px}
+}
+@media(max-width:560px){
+  .ap-lcard{gap:14px}.ap-cover{flex-basis:118px;width:118px;height:180px}
+  .ap-ctitle{font-size:11.5px}.ap-ctitle .ap-box{font-size:16px}
+  .ap-tile.t1{width:46px;height:46px;margin-left:-23px}.ap-tile.t2,.ap-tile.t3{width:30px;height:30px}.ap-tile.t2 svg,.ap-tile.t3 svg{width:14px;height:14px}
+  .ap-lc-body h3{font-size:19px}.ap-btn-s{margin-top:12px}
+  .ap-pn{grid-template-columns:1fr}.ap-pn-a.nx{text-align:left}.ap-pn-a.empty{display:none}
+  .ap-help{flex-direction:column;align-items:flex-start}
+  .ap-hero-sub{font-size:17px}
+  .ap-leadcard{padding:20px}
+  .hdr.searching .hdr-mid{background:#ffffff}
+}
+@media (prefers-reduced-motion:reduce){.ap-lcard,.ap-cta,.ap-bar i{transition:none}}
+.btn{justify-content:center}
+/* palavra longa na capa do card não pode quebrar no meio */
+.ap-ctitle .ap-box.lg{font-size:15.5px}
+.ap-btn-s{white-space:nowrap}
+@media(max-width:560px){
+  .hdr-nav{gap:6px;padding-right:8px}
+  .lnk-treinamentos{padding:0 12px!important}
+  .lnk-treinamentos svg{display:none}
+  .btn-admin{padding:0 10px!important}
+  .logo-name{font-size:14px}
+  .ap-ctitle .ap-box.lg{font-size:12.5px}
+  .ap-btn-s{font-size:12.5px;padding:0 13px}
+}
+.ap-cpill{white-space:nowrap}
+@media(max-width:560px){.ap-cpill{letter-spacing:.08em;padding:2px 7px}}
+
+/* ═══ AJUSTES DO TEMA CLARO (azul NX) ═══ */
+.hint-ok{--h-bg:#f0fdf4;--h-bd:#bbf7d0;--h-fg:#15803d}
+.toast{background:#0b1220;color:#fff}
+.modal-close:hover{color:var(--t1)}
+::selection{background:#cfe0ff;color:#0b1220}
+.hdr-nav a,.ap-pbtn,.ap-btn-s,.fb-btn,.edit-pencil{box-shadow:0 1px 2px rgba(11,18,32,.05)}
+.ap-lcard,.ap-pn-a,.ap-leadcard,.mat-list,.pl,.tr-learn,.tr-note,.intro-card{box-shadow:0 1px 2px rgba(11,18,32,.04),0 10px 28px -14px rgba(11,18,32,.14)}
+.ap-lcard:hover{box-shadow:0 1px 2px rgba(11,18,32,.04),0 18px 36px -16px rgba(7,86,255,.28)}
+.ap-box::before,.ap-box::after{background:#fff}
+.content-body code,.acc-body code,code.ic,.lesson-body code{color:#0547d2}
+/* capas dos cards no claro */
+.ap-cover{background:radial-gradient(120px 90px at 50% 100%,rgba(7,86,255,.22),transparent 70%),linear-gradient(180deg,#f4f7ff,#e2ebff);border-color:#d3e0fb}
+.ap-ctitle{color:#0b1220}
+.ap-tile{border-color:rgba(11,18,32,.06);box-shadow:0 10px 22px rgba(11,18,32,.14)}
+.ap-tile.t1{background:linear-gradient(145deg,#3d7bff,#0547d2);color:#fff}
+.ap-tile.t2,.ap-tile.t3{background:#fff;color:#0756ff}
+.ap-cover.v-a{background:radial-gradient(120px 90px at 50% 100%,rgba(232,119,42,.24),transparent 70%),linear-gradient(180deg,#fff8f1,#ffe8d4);border-color:#f6d3b3}
+.v-a .ap-tile.t1{background:linear-gradient(145deg,#ffa766,#e0661c)}
+.v-a .ap-tile.t2,.v-a .ap-tile.t3{background:#fff;color:#e0661c}
+.v-a .ap-box{background:rgba(232,119,42,.1)}
+.ap-cover.v-t{background:radial-gradient(120px 90px at 50% 100%,rgba(10,165,236,.22),transparent 70%),linear-gradient(180deg,#f2fbff,#dcf1fc);border-color:#c4e6f7}
+.v-t .ap-tile.t1{background:linear-gradient(145deg,#38bdf8,#0a8fd0)}
+.v-t .ap-tile.t2,.v-t .ap-tile.t3{background:#fff;color:#0a8fd0}
+.v-t .ap-box{background:rgba(10,165,236,.1)}
+.ap-cpill{background:#fff;color:#334155}
+.ap-lcard.feat{background:linear-gradient(135deg,#fff4ea,#ffffff 55%);border-color:#f6c9a1}
+.ap-lcard.feat:hover{border-color:#e8772a}
+.ap-lcard.feat .ap-btn-s{color:#fff;background:linear-gradient(180deg,#ffa766,#e8772a)}
+.ap-lcard.done::after{background-color:#0756ff}
+.ap-video{background:linear-gradient(180deg,#f3f7ff,#ffffff)}
+/* logo no topo */
+img.logo-mark{display:block;width:30px;height:30px;padding:0;background:none;border:0;border-radius:9px;object-fit:cover;box-shadow:0 6px 16px rgba(7,86,255,.25)}
+/* marca do topo: "NX" (Ethnocentric, da logo) + "Digital" (League Spartan) */
+.logo-name{display:inline-flex;align-items:center;gap:7px;font-size:inherit}
+.logo-nx{display:block;height:18px;width:auto;color:#0756ff;flex-shrink:0}
+.logo-dg{font-family:'League Spartan',var(--font);font-weight:600;font-size:21px;letter-spacing:-.01em;color:var(--t1);line-height:1;margin-top:3px}
+@media(max-width:560px){.logo-nx{height:14px}.logo-dg{font-size:18px}}
+/* logo clicável, ações da caixa de ajuda e rodapé do menu */
+a.hdr-logo{cursor:pointer;text-decoration:none}
+a.hdr-logo:hover .logo-dg{color:#0756ff}
+.ap-help-acts{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.ap-cta.sm{min-height:34px;padding:0 16px;font-size:13px;font-weight:700;box-shadow:0 6px 16px rgba(7,86,255,.22)}
+.sb-footer{flex-wrap:wrap}
+.sb-footer a:hover{color:#0756ff}
+.sb-ft-sep{color:var(--ap-dim)}
+@media(max-width:560px){.ap-help-acts{justify-content:flex-start}}
+/* "NX" da logo dentro do quadrado azul do título */
+.ap-box-nx{display:inline-flex;align-items:center;vertical-align:-.08em;height:1.02em;padding:0 .2em;color:#0756ff}
+.ap-box-nx .ap-nx{display:block;height:.58em;width:auto}
+/* busca: sugestões, ícone por tipo, trecho e "não encontrou" */
+.sdrop{max-height:min(70vh,560px);overflow-y:auto;padding:6px 0}
+.sd-hdr{padding:10px 16px 6px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;border-bottom:0;color:var(--ap-dim)}
+.sd-item{display:flex;gap:12px;align-items:flex-start;padding:10px 16px;border-bottom:0;border-radius:12px;margin:0 6px}
+.sd-item:hover,.sd-item.on{background:#f3f7ff}
+.sd-ic{flex:0 0 30px;height:30px;border-radius:9px;background:#eef4ff;color:#0756ff;display:flex;align-items:center;justify-content:center}
+.sd-ic svg{width:15px;height:15px}
+.sd-tx{min-width:0;flex:1}
+.sd-q{font-weight:600;line-height:1.35}
+.sd-snip{font-size:12.5px;color:var(--t3);line-height:1.45;margin-top:2px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sd-cat{font-size:11.5px;margin-top:3px}
+.sdrop mark{background:#dbe7ff;color:#0547d2;border-radius:3px;padding:0 1px}
+.sd-dica{padding:10px 16px 8px;font-size:12.5px;color:var(--t3);border-top:1px solid var(--bd);margin-top:6px}
+.sd-dica b{color:var(--t1);font-weight:600}
+.sd-foot{padding:10px 16px 8px;font-size:12.5px;color:var(--t3);border-top:1px solid var(--bd);margin-top:6px}
+.sd-foot a{color:#0756ff;font-weight:600}
+.sd-none{padding:26px 22px 22px;text-align:center}
+.sd-none-ic{width:46px;height:46px;margin:0 auto 12px;border-radius:14px;background:#eef4ff;color:#0756ff;display:flex;align-items:center;justify-content:center}
+.sd-none-ic svg{width:22px;height:22px}
+.sd-none b{display:block;color:var(--t1);font-size:15px}
+.sd-none p{margin:6px auto 14px;max-width:320px;font-size:13.5px;color:var(--t3);line-height:1.5}
+.sd-none .ap-cta svg{width:15px;height:15px}
+.sd-sug{align-items:center}
+.sd-sug .sd-q{font-weight:600}
+.sd-go{color:var(--ap-dim);display:flex;opacity:0;transition:opacity .15s}
+.sd-go svg{width:14px;height:14px}
+.sd-sug:hover .sd-go,.sd-sug.on .sd-go{opacity:1;color:#0756ff}
+/* aula e treinamento com a coluna da esquerda: conteúdo centralizado no espaço que sobra */
+body:not(.ap-full) .content.player-mode,body:not(.ap-full) .content.tr-mode{margin-left:auto;margin-right:auto;max-width:960px}
+body:not(.ap-full) .ap-lp{padding-top:30px}
+/* dentro de uma aula, nenhuma página da Central aparece marcada no menu */
+body.ap-trein .sb-item.active[onclick^="navigateTo"]{color:var(--t2);font-weight:inherit;background:none;border-left-color:transparent}
+body.ap-trein .sb-item.active[onclick^="navigateTo"] .sb-ic,body.ap-trein .sb-item.active[onclick^="navigateTo"] svg{color:var(--t4)}
+
+/* ─── celulares: ajustes finos (320px a 430px, deitado e tablet) ─── */
+.ap-grid,.hh-grid{container-type:inline-size}
+.ap-grid>*,.hh-grid>*{min-width:0}
+.ap-lcard{min-width:0;max-width:100%}
+@container (max-width:400px){
+  .ap-lcard{gap:12px;padding:12px;border-radius:22px}
+  .ap-cover{flex:0 0 96px;width:96px;height:158px;padding:10px 6px;border-radius:15px}
+  .ap-cpill{font-size:6.5px;padding:2px 5px;letter-spacing:.06em}
+  .ap-ctitle{font-size:10px;margin-top:8px}
+  .ap-ctitle .ap-box{font-size:13.5px}.ap-ctitle .ap-box.lg{font-size:11px}
+  .ap-tiles{bottom:10px;height:60px}
+  .ap-tile.t1{width:42px;height:42px;margin-left:-21px;border-radius:13px}.ap-tile.t1 svg{width:20px;height:20px}
+  .ap-tile.t2,.ap-tile.t3{width:26px;height:26px;border-radius:9px}.ap-tile.t2{left:6px}.ap-tile.t3{right:6px}
+  .ap-tile.t2 svg,.ap-tile.t3 svg{width:12px;height:12px}
+  .ap-lc-body{padding:4px 2px 4px 0}
+  .ap-eyebrow{font-size:10.5px;letter-spacing:.1em}
+  .ap-lc-body h3{font-size:17px;line-height:1.18}
+  .ap-lc-body p{font-size:13.5px}
+  .ap-btn-s{white-space:normal;height:auto;min-height:36px;padding:7px 13px;font-size:12.5px;line-height:1.25;margin-top:12px}
+  .ap-lcard.done::after{right:10px;top:10px;width:22px;height:22px;background-size:13px}
+}
+@media(max-width:900px){
+  .sb-lesson{min-height:40px;padding-top:9px;padding-bottom:9px;font-size:13.5px}
+  .sb-item,.sb-sub-item{min-height:40px}
+  body.ap-trein .content,body.ap-full .content{padding-top:8px}
+  .ap-lp{padding-top:18px}
+}
+@media(max-width:560px){
+  body.ap-full .content,body.ap-trein .content{padding-left:16px!important;padding-right:16px!important}
+  .ap-home{padding-top:30px}
+  .ap-hero-t{font-size:clamp(34px,10.4vw,44px);margin-top:20px}
+  .ap-hero-sub{font-size:16px;margin-top:16px}
+  .ap-acts{margin-top:24px}.ap-acts>*{width:100%}
+  .ap-cta{font-size:14.5px;padding:12px 18px}
+  .ap-prog{margin-top:30px}
+  .ap-sec-t{margin-top:56px}
+  .ap-help{padding:20px;margin-top:36px}.ap-help-acts{width:100%}.ap-help-acts>*{flex:1 1 auto;justify-content:center}
+  .ap-ft{margin-top:40px;padding:28px 8px}
+  .ap-lhero{margin-top:24px}.ap-lhero h1{font-size:clamp(28px,8.6vw,38px)}.ap-lhero p{font-size:16px}
+  .ap-video{margin-top:26px;border-radius:18px}
+  .ap-finish{padding:20px;margin-top:40px}
+  .ap-topnav .ap-pbtn.sm{min-height:38px}
+  .home-hero{padding:20px 16px 18px;border-radius:20px}
+  .fb-row{padding:18px}
+  .page-title{font-size:clamp(26px,8vw,34px)}
+}
+@media(max-width:360px){
+  .ap-badge{font-size:11px;letter-spacing:.1em;padding:0 12px}
+  .hdr-nav{gap:4px}.lnk-treinamentos{padding:0 10px!important;font-size:12.5px!important}
+}
+/* ícones de âncora do GitBook (invisíveis) não podem vazar para o lado no celular */
+.content-body svg,.acc-body svg,.lesson-body svg{overflow:hidden}
+.content-body svg[class*="hash"],.acc-body svg[class*="hash"],.lesson-body svg[class*="hash"]{display:none}
+</style>
 </head>
 <body>
 
 <!-- Boot loader: enquanto o servidor não responde, mostra "carregando" em vez de conteúdo antigo -->
 <div id="bootLoader" style="position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:#ffffff;">
-  <div style="width:42px;height:42px;border:4px solid #e2e4f0;border-top-color:#5A64F2;border-radius:50%;animation:nxspin .8s linear infinite;"></div>
+  <div style="width:42px;height:42px;border:4px solid #e3e8ef;border-top-color:#0756ff;border-radius:50%;animation:nxspin .8s linear infinite;"></div>
   <div style="font-size:14px;color:#6b7280;font-family:system-ui,-apple-system,sans-serif;">Carregando conteúdo…</div>
 </div>
 <style>@keyframes nxspin{to{transform:rotate(360deg)}}</style>
@@ -743,16 +1369,15 @@ html.nav-open,body.nav-open{overflow:hidden}
   <button class="hdr-burger" id="hdrBurger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="sidebar" onclick="toggleSidebar()">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
   </button>
-  <div class="hdr-logo">
-    <div class="logo-mark">NX</div>
+  <a class="hdr-logo" href="/" aria-label="Página inicial da Central de Ajuda" onclick="event.preventDefault();goTreinamentos()">
     <span class="logo-name">NX Digital</span>
     <span class="logo-sep">/</span>
     <span class="logo-sub">Ajuda</span>
-  </div>
+  </a>
   <div class="hdr-mid">
     <div class="hdr-search">
       <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="9" r="6"/><path d="M15 15l-3.5-3.5"/></svg>
-      <input id="searchInput" type="text" placeholder="Perguntar ou pesquisar..." oninput="doSearch(this.value)" autocomplete="off">
+      <input id="searchInput" type="text" placeholder="Pesquisar na Central de Ajuda..." oninput="doSearch(this.value)" onfocus="doSearch(this.value)" onkeydown="apSearchKey(event)" autocomplete="off" aria-label="Pesquisar na Central de Ajuda">
       <span class="kbd">Ctrl K</span>
     </div>
     <button class="hdr-search-close" type="button" aria-label="Fechar busca" onclick="closeMobileSearch()"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-i="x"></svg></button>
@@ -763,7 +1388,7 @@ html.nav-open,body.nav-open{overflow:hidden}
     </button>
     <a href="/" class="lnk-treinamentos" onclick="event.preventDefault();goTreinamentos()"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-i="graduation-cap"></svg>Treinamentos</a>
     <a href="/central-de-ajuda" class="lnk-central" onclick="event.preventDefault();goCentral()">Central de ajuda</a>
-    <a href="mailto:suporte@nxdigital.com.br" class="lnk-suporte">Suporte</a>
+    <a href="https://wa.me/5548936180186?text=Ol%C3%A1!%20Vim%20pela%20Central%20de%20Ajuda%20da%20NX%20e%20preciso%20de%20ajuda." target="_blank" rel="noopener" class="lnk-suporte js-suporte" onclick="this.href=apSuporteUrl()">Suporte</a>
     <a href="#" class="btn-admin" onclick="openAdmin(event)"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-i="settings"></svg><span class="lbl-admin">Admin</span></a>
   </nav>
 </header>
@@ -782,7 +1407,7 @@ html.nav-open,body.nav-open{overflow:hidden}
   <nav class="sb-inner" id="sidebarNav"></nav>
   <div class="sb-footer">
     <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" width="14" height="14"><circle cx="10" cy="10" r="7"/><path d="M10 6v4l3 2"/></svg>
-    <a href="mailto:suporte@nxdigital.com.br">Suporte NX Digital</a>
+    <a class="js-suporte" href="https://wa.me/5548936180186?text=Ol%C3%A1!%20Vim%20pela%20Central%20de%20Ajuda%20da%20NX%20e%20preciso%20de%20ajuda." target="_blank" rel="noopener" onclick="this.href=apSuporteUrl()">Suporte NX Digital</a><span class="sb-ft-sep">·</span><a href="/privacidade">Privacidade</a>
   </div>
 </aside>
 
@@ -1499,6 +2124,7 @@ function renderCurrent() {
   const r = resolvePath(location.pathname);
   applyRoute(r);
   render();
+  apCanonicalizar(r);
   const primeiraVez = !bootRendered;
   bootRendered = true;
   hideBootLoader();
@@ -1648,18 +2274,7 @@ function render() {
   renderRpLinks();
 }
 
-function applySettings() {
-  const s = DATA.settings;
-  document.title = 'Central de Ajuda — ' + s.company;
-  document.querySelector('.logo-name').textContent = s.company;
-  document.querySelector('.logo-sub').textContent = s.subtitle;
-  document.querySelectorAll('a[href^="mailto"]').forEach(a => { a.href = 'mailto:' + s.email; });
-  const c = s.color || '#5A64F2';
-  const hex2rgb = h => { const r=parseInt(h.slice(1,3),16),g=parseInt(h.slice(3,5),16),b=parseInt(h.slice(5,7),16); return r+','+g+','+b; };
-  document.documentElement.style.setProperty('--brand', c);
-  document.documentElement.style.setProperty('--brand-dark', shadeColor(c, -20));
-  document.documentElement.style.setProperty('--brand-bg', hexToRgba(c, 0.08));
-}
+
 
 function shadeColor(col, amt) {
   let num = parseInt(col.slice(1), 16);
@@ -1909,6 +2524,9 @@ function moveSection(draggedId, mode, targetOrGroup) {
 function renderContent() {
   // a tela da aula usa uma coluna mais larga, para caber vídeo + playlist
   const main = document.getElementById('mainContent');
+  // só a página inicial fica sem o menu lateral; aulas e artigos mostram a coluna da esquerda
+  document.body.classList.toggle('ap-full', currentView === 'treinamentos');
+  document.body.classList.toggle('ap-trein', currentView !== 'sec');
   if (main) {
     main.classList.toggle('player-mode', currentView === 'lesson');
     main.classList.toggle('tr-mode', currentView === 'treinamentos' || currentView === 'course');
@@ -2099,54 +2717,9 @@ function slugify(str) {
     .replace(/\s+/g, '-').replace(/-+/g, '-').replace(/^-+|-+$/g, '');
 }
 
-function buildSlugs() {
-  SEC_SLUG = {}; FAQ_SLUG = {}; SEC_BY_SLUG = {}; FAQ_BY_SLUG = {};
-  const usedSec = new Set();
-  DATA.sections.forEach(s => {
-    let base = (s.slug && slugify(s.slug)) || slugify(s.name) || s.id;
-    if (!base) base = s.id;
-    let slug = base, n = 2;
-    while (usedSec.has(slug)) { slug = base + '-' + n; n++; }
-    usedSec.add(slug);
-    SEC_SLUG[s.id] = slug; SEC_BY_SLUG[slug] = s.id;
-  });
-  const usedFaq = {};
-  DATA.faqs.forEach(f => {
-    if (!usedFaq[f.secId]) usedFaq[f.secId] = new Set();
-    let base = (f.slug && slugify(f.slug)) || slugify(f.q) || f.id;
-    if (!base) base = f.id;
-    base = base.slice(0, 60).replace(/-+$/, '');
-    let slug = base, n = 2;
-    while (usedFaq[f.secId].has(slug)) { slug = base + '-' + n; n++; }
-    usedFaq[f.secId].add(slug);
-    FAQ_SLUG[f.id] = slug; FAQ_BY_SLUG[f.secId + '/' + slug] = f.id;
-  });
-  buildCourseSlugs();
-}
 
-function buildCourseSlugs() {
-  COURSE_SLUG = {}; COURSE_BY_SLUG = {}; LESSON_SLUG = {}; LESSON_BY_SLUG = {};
-  const usedCourse = new Set();
-  (DATA.courses || []).forEach(c => {
-    let base = (c.slug && slugify(c.slug)) || slugify(c.name) || c.id;
-    if (!base) base = c.id;
-    let slug = base, n = 2;
-    while (usedCourse.has(slug)) { slug = base + '-' + n; n++; }
-    usedCourse.add(slug);
-    COURSE_SLUG[c.id] = slug; COURSE_BY_SLUG[slug] = c.id;
-    const usedL = new Set();
-    courseLessons(c).forEach(x => {
-      const l = x.lesson;
-      let b = (l.slug && slugify(l.slug)) || slugify(l.title) || l.id;
-      if (!b) b = l.id;
-      b = b.slice(0, 60).replace(/-+$/, '');
-      let s2 = b, k = 2;
-      while (usedL.has(s2)) { s2 = b + '-' + k; k++; }
-      usedL.add(s2);
-      LESSON_SLUG[l.id] = s2; LESSON_BY_SLUG[c.id + '/' + s2] = l.id;
-    });
-  });
-}
+
+
 
 // A home do site é a área de Treinamentos. A central de ajuda continua inteira,
 // só deixou de ser a primeira tela — ela vive em /central-de-ajuda e no menu.
@@ -2168,27 +2741,7 @@ function urlForFaq(faqId) {
   if (!f) return '/';
   return '/' + (SEC_SLUG[f.secId] || f.secId) + '/' + (FAQ_SLUG[faqId] || faqId);
 }
-function resolvePath(pathname) {
-  const parts = decodeURIComponent(pathname || '/').replace(/^\/+|\/+$/g, '').split('/').filter(Boolean);
-  if (parts.length === 0) {
-    return temTreinamentos() ? { view: 'treinamentos' } : { view: 'sec', secId: introSecId() };
-  }
-  if (parts[0] === 'central-de-ajuda' && !parts[1]) return { view: 'sec', secId: introSecId() };
-  // /treinamentos, /treinamentos/curso, /treinamentos/curso/aula
-  if (parts[0] === 'treinamentos' || parts[0] === 'trilhas') {   // 'trilhas' era o nome antigo
-    if (!parts[1]) return { view: 'treinamentos' };
-    const courseId = COURSE_BY_SLUG[parts[1]];
-    if (!courseId) return { view: 'treinamentos' };
-    if (!parts[2]) return { view: 'course', courseId };
-    const lessonId = LESSON_BY_SLUG[courseId + '/' + parts[2]] || null;
-    return lessonId ? { view: 'lesson', courseId, lessonId } : { view: 'course', courseId };
-  }
-  const secId = SEC_BY_SLUG[parts[0]];
-  if (!secId) return { view: 'sec', secId: 'intro' };
-  let faqId = null;
-  if (parts[1]) faqId = FAQ_BY_SLUG[secId + '/' + parts[1]] || null;
-  return { view: 'sec', secId, faqId };
-}
+
 
 // aplica o resultado de resolvePath ao estado da tela
 function applyRoute(r) {
@@ -2404,64 +2957,7 @@ document.addEventListener('keydown', e => {
 // ═══════════════════════════════════════════
 // SEARCH
 // ═══════════════════════════════════════════
-function doSearch(val) {
-  const drop = document.getElementById('searchDrop');
-  if (!val || val.length < 2) { drop.style.display = 'none'; return; }
-  const v = val.toLowerCase();
-  const secMap = {};
-  DATA.sections.forEach(s => secMap[s.id] = s.name);
 
-  // as páginas da Central de Ajuda (título e corpo) são o grosso do conteúdo —
-  // sem isso a busca só achava FAQ e treinamento, ignorando a documentação em si
-  const secHits = [];
-  DATA.sections.forEach(s => {
-    if (s.id === 'intro') return;
-    if (cleanName(s.name).toLowerCase().includes(v) || stripHtml(s.body).toLowerCase().includes(v)) {
-      secHits.push({ kind: 'sec', id: s.id, title: cleanName(s.name), cat: secGroupLabel(s) });
-    }
-  });
-
-  const faqHits = [];
-  DATA.faqs.forEach(f => {
-    if (f.q.toLowerCase().includes(v) || (f.tags || '').toLowerCase().includes(v) || f.a.toLowerCase().includes(v)) {
-      faqHits.push({ kind: 'faq', id: f.id, title: cleanName(f.q), cat: secMap[f.secId] || '' });
-    }
-  });
-
-  // treinamentos e aulas também entram na busca
-  const trHits = [];
-  allCourses().forEach(c => {
-    if (c.name.toLowerCase().includes(v) || (c.desc || '').toLowerCase().includes(v)) {
-      trHits.push({ kind: 'course', courseId: c.id, title: courseTitle(c), cat: 'Treinamento · ' + plural(courseLessons(c).length, 'aula', 'aulas') });
-    }
-    courseLessons(c).forEach(x => {
-      const l = x.lesson;
-      if (l.title.toLowerCase().includes(v) || (l.body || '').toLowerCase().includes(v)) {
-        trHits.push({ kind: 'lesson', id: l.id, courseId: c.id, title: l.title, cat: 'Aula · ' + courseTitle(c) });
-      }
-    });
-  });
-
-  // as perguntas são muitas — sem uma cota, treinamentos e seções nunca apareceriam
-  const trTop = trHits.slice(0, 3);
-  const central = secHits.concat(faqHits);
-  const top = trTop.concat(central.slice(0, 8 - trTop.length));
-  drop.style.display = 'block';
-  if (!top.length) { drop.innerHTML = '<div class="sd-empty">Nenhum resultado encontrado.</div>'; return; }
-
-  // escapa o texto digitado antes de virar regex (senão "(" quebra a busca)
-  const re = new RegExp(esc(val).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi');
-  drop.innerHTML = '<div class="sd-hdr">' + top.length + ' resultado(s) para "<strong>' + esc(val) + '</strong>"</div>' +
-    top.map(h => {
-      const go = h.kind === 'lesson' ? "openLesson('" + h.courseId + "','" + h.id + "')"
-                : h.kind === 'course' ? "openCourse('" + h.courseId + "')"
-                : h.kind === 'sec' ? "jumpToSec('" + h.id + "')"
-                : "jumpToFaq('" + h.id + "')";
-      return '<div class="sd-item" onclick="' + go + ';closeSearchDrop()">' +
-             '<div class="sd-q">' + esc(h.title).replace(re, s => '<mark>' + s + '</mark>') + '</div>' +
-             '<div class="sd-cat">' + esc(h.cat) + '</div></div>';
-    }).join('');
-}
 function closeSearchDrop() {
   document.getElementById('searchDrop').style.display = 'none';
   document.getElementById('searchInput').value = '';
@@ -2989,7 +3485,7 @@ function openSecForm(id, presetParent) {
 function secSlugPreview() {
   const name = document.getElementById('secFormName').value;
   const slug = document.getElementById('secFormSlug').value;
-  const final = slugify(slug) || slugify(name) || 'secao';
+  const final = slugify(slug) || apSlugOpcoes(cleanName(name))[0] || 'secao';
   const el = document.getElementById('secSlugPreview');
   if (el) el.textContent = 'Link: ' + location.origin + '/' + final;
 }
@@ -3203,10 +3699,8 @@ function plural(n, one, many) { return n + ' ' + (n === 1 ? one : many); }
 // ── navegação ──
 // a área de treinamentos é a home; /treinamentos continua valendo para links antigos
 function urlTreinamentos() { return temTreinamentos() ? '/' : '/treinamentos'; }
-function urlForCourse(id) { return '/treinamentos/' + (COURSE_SLUG[id] || id); }
-function urlForLesson(courseId, lessonId) {
-  return '/treinamentos/' + (COURSE_SLUG[courseId] || courseId) + '/' + (LESSON_SLUG[lessonId] || lessonId);
-}
+
+
 
 function goTreinamentos(push) {
   currentView = 'treinamentos'; currentCourse = null; currentLesson = null;
@@ -3300,7 +3794,7 @@ function progressBarHtml(pct) {
 }
 
 // ── personalização de cada treinamento (definida no painel admin) ──
-function courseAccent(c) { return (c && c.color) || DATA.settings.color || '#5A64F2'; }
+
 // Ícone do treinamento, pelas mesmas regras dos menus da central. O emoji que
 // estiver salvo no nome continua no banco — some só na hora de exibir.
 function courseIcon(c) { return iconFor((c && c.name) || '', 'graduation-cap'); }
@@ -3344,19 +3838,7 @@ function proximoPasso() {
   return l ? { course: c, lesson: l, retomar: false } : null;
 }
 
-function cursoCardHtml(c) {
-  const st = courseStats(c);
-  return '<button class="tr-card accent" style="--acc:' + esc(courseAccent(c)) + '" onclick="openCourse(\'' + c.id + '\')">' +
-    (c.badge ? '<span class="tr-card-badge" style="color:' + esc(courseAccent(c)) + '">' + esc(c.badge) + '</span>' : '') +
-    '<div class="tr-card-cover"' + coverStyle(c) + '>' + coverInner(c) + '</div>' +
-    '<div class="tr-card-in">' +
-      '<div class="tr-card-name">' + esc(courseTitle(c)) + '</div>' +
-      '<div class="tr-card-desc">' + esc(c.desc || '') + '</div>' +
-      '<div class="tr-card-meta">' + plural(st.total, 'aula', 'aulas') +
-        (st.done ? ' · ' + st.done + ' concluída' + (st.done === 1 ? '' : 's') : '') + '</div>' +
-      progressBarHtml(st.pct) +
-    '</div></button>';
-}
+
 
 function cursoDestaqueHtml(c) {
   const st = courseStats(c);
@@ -3372,13 +3854,7 @@ function cursoDestaqueHtml(c) {
     '</div></button>';
 }
 
-function faixaCentralHtml() {
-  return '<div class="tr-help">' +
-    '<div class="tr-help-tx"><b>Precisa de uma resposta rápida?</b>' +
-      'A Central de Ajuda tem o passo a passo escrito de cada tela do sistema.</div>' +
-    '<button class="tr-help-btn" onclick="goCentral()">Abrir a Central de Ajuda →</button>' +
-    '</div>';
-}
+
 
 // Faixa no topo da home. É a primeira coisa que o cliente vê ao abrir o site.
 function homeHeroHtml() {
@@ -3406,63 +3882,14 @@ function homeHeroHtml() {
   return '<section class="home-hero">' +
     '<div class="hh-lbl">Comece por aqui</div>' +
     '<h2 class="hh-title">Treinamentos em vídeo</h2>' +
-    '<p class="hh-sub">Aprenda a usar o sistema seguindo os vídeos na ordem certa. Marque cada aula como concluída — o seu progresso fica salvo.</p>' +
+    '<p class="hh-sub">Aprenda a usar o sistema seguindo os vídeos na ordem certa. Marque cada aula como concluída, o seu progresso fica salvo.</p>' +
     resume + corpo +
     (list.length ? '<button class="hh-all" onclick="goTreinamentos()">Ver todos os treinamentos →</button>' : '') +
     '</section>';
 }
 
 // ── telas ──
-function renderTreinamentosIndex() {
-  const list = allCourses();
-  const s = DATA.settings;
-  const passo = proximoPasso();
-  const geral = progressoGeral();
-  const destaque = cursoDestaque();
 
-  // ── capa: os textos vêm do painel admin, com um padrão sensato ──
-  let html = '<section class="tr-hero">' +
-    '<div class="tr-hero-lbl">' + esc(s.trLbl || 'Comece por aqui') + '</div>' +
-    '<h1 class="tr-hero-title">' + esc(s.trTitle || 'Aprenda a configurar a ' + s.company) + '</h1>' +
-    '<p class="tr-hero-sub">' + esc(s.trSub || 'Vídeos curtos, na ordem certa, do primeiro acesso até a ferramenta rodando. Marque cada aula como concluída — o seu progresso fica salvo neste navegador.') + '</p>' +
-    '<div class="tr-hero-acts">';
-  if (passo) {
-    html += '<button class="tr-hero-cta" onclick="openLesson(\'' + passo.course.id + '\',\'' + passo.lesson.id + '\')">▶ ' +
-            esc(s.trCta || (passo.retomar ? 'Continuar de onde parei' : 'Começar agora')) +
-            ' · ' + esc(passo.lesson.title) + '</button>';
-  }
-  html += '<button class="tr-hero-2nd" onclick="goCentral()">Central de Ajuda</button>' +
-          '</div>';
-  if (geral.total) {
-    html += '<div class="tr-hero-prog"><div class="tr-bar"><span style="width:' + geral.pct + '%"></span></div>' +
-            '<b>' + geral.done + ' de ' + geral.total + ' aulas · ' + geral.pct + '%</b></div>';
-  }
-  html += '</section>';
-
-  if (isAdmin()) {
-    html += '<div class="admin-edit-bar"><button class="edit-pencil" onclick="openCourseFormInline()">➕ Novo treinamento</button></div>';
-  }
-
-  if (!list.length) {
-    html += '<div class="tr-empty">Nenhum treinamento publicado ainda.' +
-            (isAdmin() ? '<br>Clique em <strong>Novo treinamento</strong> para criar o primeiro.' : '') + '</div>';
-  } else {
-    if (destaque) {
-      html += '<div class="tr-sect">Comece por aqui</div>' + cursoDestaqueHtml(destaque);
-    }
-    const resto = list.filter(c => c !== destaque);
-    if (resto.length) {
-      html += '<div class="tr-sect">' + (destaque ? 'Depois, aprofunde' : 'Treinamentos') + '</div>' +
-              '<div class="tr-grid">' + resto.map(cursoCardHtml).join('') + '</div>';
-    }
-  }
-
-  html += faixaCentralHtml();
-
-  document.getElementById('mainContent').innerHTML = html;
-  enhanceContent();
-  window.scrollTo(0, 0);
-}
 
 function renderCoursePage() {
   const c = courseById(currentCourse);
@@ -3534,65 +3961,7 @@ function renderCoursePage() {
   window.scrollTo(0, 0);
 }
 
-function renderLessonPage() {
-  const c = courseById(currentCourse);
-  const l = c ? lessonById(c, currentLesson) : null;
-  if (!c) { currentView = 'treinamentos'; currentCourse = null; currentLesson = null; renderTreinamentosIndex(); return; }
-  if (!l) { currentView = 'course'; currentLesson = null; renderCoursePage(); return; }
 
-  const mod = moduleOfLesson(c, l.id);
-  const nb = lessonNeighbors(c, l.id);
-  const st = courseStats(c);
-  const done = isDone(l.id);
-
-  let html = '<div style="--acc:' + esc(courseAccent(c)) + '">';
-  html += '<div class="tr-crumb"><a onclick="goTreinamentos()">Treinamentos</a><span>›</span>' +
-          '<a onclick="openCourse(\'' + c.id + '\')">' + esc(courseTitle(c)) + '</a></div>';
-  html += '<div class="player"><div class="player-main">';
-  html += lessonVideoHtml(l);
-  html += '<h1 class="lesson-title">' + esc(l.title) + '</h1>' +
-          '<div class="lesson-meta">' + (mod && mod.name ? esc(mod.name) + ' · ' : '') +
-          'Aula ' + (nb.index + 1) + ' de ' + nb.total + (l.duration ? ' · ' + esc(l.duration) : '') + '</div>';
-
-  if (isAdmin()) {
-    html += '<div class="admin-edit-bar"><button class="edit-pencil" onclick="editLessonInline(\'' + c.id + '\',\'' + (mod ? mod.id : '') + '\',\'' + l.id + '\')">✏️ Editar aula</button></div>';
-  }
-  if (l.body) html += '<div class="lesson-body">' + l.body + '</div>';
-  html += materialsHtml(l);
-
-  html += '<div class="tr-actions">';
-  if (!done) {
-    html += '<button class="btn btn-done" onclick="completeAndNext(\'' + c.id + '\',\'' + l.id + '\')">✓ ' +
-            (nb.next ? 'Concluir e avançar' : 'Marcar como concluída') + '</button>';
-  } else {
-    html += '<button class="btn btn-undone" onclick="toggleLessonDone(\'' + l.id + '\')">✓ Concluída — desmarcar</button>';
-    if (nb.next) html += '<button class="btn btn-primary" onclick="openLesson(\'' + c.id + '\',\'' + nb.next.id + '\')">Próxima aula →</button>';
-  }
-  html += '<span class="tr-done-count">' + st.done + '/' + st.total + ' concluídas</span></div>';
-
-  if (nb.prev || nb.next) {
-    html += '<div class="tr-nav">';
-    html += nb.prev
-      ? '<button class="tr-nav-btn" onclick="openLesson(\'' + c.id + '\',\'' + nb.prev.id + '\')"><div class="tr-nav-lbl">← Anterior</div><div class="tr-nav-t">' + esc(nb.prev.title) + '</div></button>'
-      : '<span style="flex:1"></span>';
-    html += nb.next
-      ? '<button class="tr-nav-btn next" onclick="openLesson(\'' + c.id + '\',\'' + nb.next.id + '\')"><div class="tr-nav-lbl">Próxima →</div><div class="tr-nav-t">' + esc(nb.next.title) + '</div></button>'
-      : '<span style="flex:1"></span>';
-    html += '</div>';
-  }
-
-  html += '</div>' + playlistHtml(c, l.id) + '</div></div>';
-
-  document.getElementById('mainContent').innerHTML = html;
-  enhanceContent();
-  window.scrollTo(0, 0);
-  // em tela estreita a playlist começa recolhida, para o vídeo aparecer primeiro
-  const pl = document.getElementById('playlist');
-  if (pl && window.matchMedia('(max-width:1080px)').matches) pl.classList.add('closed');
-  // deixa a aula atual visível na playlist sem rolar a página
-  const at = document.querySelector('.pl-item.active');
-  if (at && at.scrollIntoView) at.scrollIntoView({ block: 'nearest' });
-}
 
 // Lista de aulas ao lado do vídeo — é o que dá a sensação de área de membros:
 // o aluno vê onde está, o que já fez e o que falta sem sair da aula. Mostra
@@ -3721,7 +4090,7 @@ function renderAdminCourses() {
       '<div style="min-width:0">' +
         '<div class="admin-sec-name">' + esc(c.name) + '</div>' +
         '<div class="admin-sec-id">' + plural(st.total, 'aula', 'aulas') + ' · ' +
-          plural((c.modules || []).length, 'módulo', 'módulos') + ' · /treinamentos/' + (COURSE_SLUG[c.id] || c.id) + '</div>' +
+          plural((c.modules || []).length, 'módulo', 'módulos') + ' · ' + urlForCourse(c.id) + '</div>' +
       '</div>' +
       '<div class="admin-faq-actions">' +
         '<button class="btn btn-secondary btn-sm" title="Subir" onclick="moveCourse(\'' + c.id + '\',-1)"' + (i === 0 ? ' disabled' : '') + '>↑</button>' +
@@ -3839,9 +4208,9 @@ function closeCourseForm() {
 function courseSlugPreview() {
   const name = document.getElementById('courseFormName').value;
   const slug = document.getElementById('courseFormSlug').value;
-  const final = slugify(slug) || slugify(name) || 'treinamento';
+  const final = slugify(slug) || apSlugOpcoes(name)[0] || 'treinamento';
   const el = document.getElementById('courseSlugPreview');
-  if (el) el.textContent = 'Link: ' + location.origin + '/treinamentos/' + final;
+  if (el) el.textContent = 'Link: ' + location.origin + '/curso/' + final;
 }
 function saveCourse() {
   const name = document.getElementById('courseFormName').value.trim();
@@ -4031,9 +4400,9 @@ function closeLessonForm() {
 function lessonSlugPreview() {
   const t = document.getElementById('lessonFormT').value;
   const slug = document.getElementById('lessonFormSlug').value;
-  const final = slugify(slug) || slugify(t) || 'aula';
+  const final = slugify(slug) || apSlugOpcoes(t)[0] || 'aula';
   const el = document.getElementById('lessonSlugPreview');
-  if (el) el.textContent = 'Link: ' + location.origin + '/treinamentos/treinamento/' + final;
+  if (el) el.textContent = 'Link: ' + location.origin + '/aula/' + final;
 }
 function parseMaterials(raw) {
   return (raw || '').split('\n').map(line => {
@@ -4099,6 +4468,590 @@ if (readCache()) {
 }
 loadFromServer();
 rteAttachImageHandlers();   // colar/soltar imagem no editor faz upload em vez de base64
+
+// ═══════════════════════════════════════════
+// VISUAL "ÁREA DO ALUNO" (mesmo padrão do Agente Pronto)
+// ═══════════════════════════════════════════
+
+function apNum(n) { return (n < 10 ? '0' : '') + n; }
+
+// coloca a caixa verde numa parte do título: no alvo (ex.: o nome da empresa)
+// ou, se o alvo não aparece, na última palavra
+function apBoxTitle(text, alvo) {
+  const t = String(text || '').trim();
+  if (!t) return '';
+  if (alvo) {
+    const i = t.toLowerCase().lastIndexOf(String(alvo).toLowerCase());
+    if (i >= 0) {
+      return esc(t.slice(0, i)) + '<em class="ap-box">' + esc(t.slice(i, i + alvo.length)) + '</em>' + esc(t.slice(i + alvo.length));
+    }
+  }
+  const m = t.match(/^(.*\s)?(\S+?)([.!?:]*)$/);
+  if (!m) return esc(t);
+  return esc(m[1] || '') + '<em class="ap-box">' + esc(m[2]) + '</em>' + esc(m[3] || '');
+}
+
+// texto da capa do card: parte de cima em caixa alta + palavra em destaque
+function apSplitCover(name) {
+  // palavras pequenas não terminam a parte de cima da capa
+  const AP_STOP = /^(e|de|da|do|das|dos|na|no|nas|nos|a|o|as|os|em|para|com|ao|à)$/i;
+  const w = cleanName(name).split(/\s+/).filter(Boolean);
+  if (w.length < 2) return { up: '', box: w[0] || '' };
+  let i = w[0].length >= 10 ? 1 : 2;
+  while (i < w.length - 1 && AP_STOP.test(w[i - 1])) i++;
+  if (i >= w.length) i = w.length - 1;
+  let box = w[i];
+  if (box.length <= 3 && i + 1 < w.length) box += ' ' + w[i + 1];
+  return { up: w.slice(0, i).join(' '), box };
+}
+
+function apCoverHtml(pill, name, icons, variant, img) {
+  if (img) return '<div class="ap-cover img" style="background-image:url(' + esc(img) + ')"></div>';
+  const sp = apSplitCover(name);
+  const ic = icons.concat(['play', 'circle-check', 'sparkles']);
+  return '<div class="ap-cover' + (variant ? ' ' + variant : '') + '">' +
+    '<span class="ap-cpill">' + esc(pill) + '</span>' +
+    '<div class="ap-ctitle">' + esc(sp.up) + (sp.up ? '<br>' : '') + '<em class="ap-box' + (sp.box.length > 11 ? ' lg' : '') + '">' + esc(sp.box) + '</em></div>' +
+    '<div class="ap-tiles">' +
+      '<span class="ap-tile t1">' + svgIcon(ic[0]) + '</span>' +
+      '<span class="ap-tile t2">' + svgIcon(ic[1]) + '</span>' +
+      '<span class="ap-tile t3">' + svgIcon(ic[2]) + '</span>' +
+    '</div></div>';
+}
+
+function apSparkSvg() {
+  return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>';
+}
+
+// link do WhatsApp do suporte, já dizendo que a pessoa veio da Central (e de qual página)
+function apSuporteUrl() {
+  const numero = '5548936180186';
+  let onde = '';
+  try {
+    if (currentView === 'sec') {
+      const sec = DATA.sections.find(x => x.id === currentSec);
+      if (sec && sec.id !== introSecId()) onde = cleanName(sec.name);
+    } else if (currentView === 'lesson') {
+      const c = courseById(currentCourse);
+      const l = c && lessonById(c, currentLesson);
+      if (l) onde = 'aula "' + l.title + '"';
+    }
+  } catch (e) {}
+  const msg = 'Olá! Vim pela Central de Ajuda da NX' + (onde ? ' (estava em: ' + onde + ')' : '') + ' e preciso de ajuda.';
+  return 'https://wa.me/' + numero + '?text=' + encodeURIComponent(msg);
+}
+
+function apFooterHtml() {
+  const s = DATA.settings;
+  return '<footer class="ap-ft">© ' + new Date().getFullYear() + ' ' + esc(s.company) + ' · Central de Ajuda · ' +
+    '<a class="js-suporte" href="' + apSuporteUrl() + '" target="_blank" rel="noopener" onclick="this.href=apSuporteUrl()">Suporte</a> · ' +
+    '<a href="/privacidade">Política de Privacidade</a></footer>';
+}
+
+// ── a cor do site é o verde do padrão; o nome e o e-mail continuam vindo do painel ──
+// "NX" desenhado a partir da logo (fonte Ethnocentric) — vira a marca do topo junto com "Digital"
+// "NX" desenhado a partir da logo (fonte Ethnocentric)
+function apNxSvg(cls) {
+  return '<svg class="' + cls + '" viewBox="3.70 4.00 131.80 50.30" role="img" aria-label="NX"><path fill="currentColor" d="M52.05,54.33C51.31,54.22 50.12,53.87 49.80,53.68C49.61,53.56 49.19,53.32 48.87,53.14C48.27,52.79 47.55,52.23 46.91,51.59C46.71,51.39 45.76,50.51 44.80,49.64C43.84,48.77 42.29,47.36 41.35,46.50C40.41,45.64 39.13,44.48 38.50,43.91C37.87,43.34 37.22,42.74 37.06,42.57C36.90,42.39 36.63,42.15 36.46,42.02C36.29,41.90 35.54,41.21 34.80,40.51C34.06,39.80 33.29,39.10 33.10,38.94C32.91,38.78 32.44,38.36 32.05,37.99C31.66,37.63 30.79,36.82 30.10,36.20C29.41,35.58 28.60,34.84 28.30,34.56C28.00,34.27 26.96,33.32 26.00,32.45C24.12,30.75 23.61,30.28 22.95,29.65C22.14,28.88 20.55,27.42 20.20,27.13C20.01,26.98 19.69,26.66 19.48,26.44C19.27,26.21 18.96,25.97 18.79,25.90L18.49,25.77L18.34,25.92L18.19,26.07L18.17,39.51L18.15,52.95L17.97,53.22C17.87,53.36 17.72,53.51 17.64,53.54C17.44,53.62 4.48,53.62 4.27,53.54C4.18,53.51 4.01,53.33 3.90,53.15L3.70,52.82L3.73,31.94L3.76,11.05L3.93,10.20C4.20,8.84 5.23,7.01 6.23,6.11C7.14,5.29 7.45,5.08 8.37,4.66L9.40,4.19L10.66,4.08C11.59,3.99 12.20,3.99 13.00,4.08L14.09,4.19L14.92,4.57C15.72,4.93 15.92,5.05 17.08,5.89C17.60,6.27 19.00,7.52 20.13,8.59C20.91,9.34 21.35,9.74 22.10,10.40C22.44,10.70 23.22,11.42 23.83,12.00C24.45,12.58 25.27,13.32 25.65,13.65C26.04,13.97 26.76,14.63 27.26,15.10C27.76,15.57 28.49,16.24 28.90,16.60C29.30,16.96 29.74,17.37 29.89,17.51C30.11,17.73 33.39,20.72 35.36,22.50C37.70,24.61 41.67,28.26 42.25,28.84C42.64,29.22 43.17,29.70 43.45,29.92C43.73,30.14 44.47,30.83 45.11,31.46C46.30,32.63 46.59,32.79 46.80,32.40C46.87,32.26 46.90,28.08 46.90,18.81C46.89,10.04 46.92,5.34 46.99,5.22C47.04,5.12 47.16,4.97 47.26,4.89L47.42,4.75L53.98,4.74L60.54,4.72L60.82,4.86C60.97,4.94 61.14,5.09 61.20,5.20C61.27,5.33 61.30,11.68 61.30,25.76L61.30,46.13L61.14,47.34C60.95,48.83 60.90,49.02 60.26,50.19C59.90,50.86 59.50,51.39 58.89,52.04L58.02,52.95L57.09,53.42C55.74,54.10 53.32,54.54 52.05,54.33ZM63.61,53.47C63.33,53.19 63.71,52.32 64.28,51.96C64.48,51.83 65.04,51.34 65.52,50.89C66.00,50.43 66.85,49.62 67.42,49.10C67.99,48.58 68.68,47.93 68.96,47.65C69.25,47.38 69.81,46.86 70.21,46.50C70.61,46.14 71.80,45.04 72.85,44.05C73.89,43.06 75.01,42.02 75.32,41.75C75.94,41.21 77.71,39.56 80.00,37.40C80.80,36.65 81.89,35.63 82.42,35.14C85.24,32.56 88.19,29.79 88.47,29.46C88.99,28.88 88.93,28.64 88.08,27.89C87.68,27.54 86.43,26.37 85.31,25.30C84.19,24.23 82.70,22.83 82.01,22.19C81.32,21.55 80.34,20.63 79.84,20.14C79.34,19.65 78.33,18.69 77.59,18.00C76.85,17.32 75.64,16.17 74.90,15.44C74.16,14.72 73.23,13.85 72.85,13.50C72.07,12.78 70.56,11.36 69.95,10.75C69.73,10.53 69.01,9.86 68.35,9.25C67.69,8.65 66.72,7.75 66.20,7.25C65.68,6.75 65.06,6.19 64.83,6.00C64.31,5.57 64.20,5.20 64.49,4.91L64.70,4.70L74.43,4.70C80.30,4.70 84.28,4.74 84.48,4.80C84.69,4.86 85.25,5.30 85.96,5.97C86.59,6.56 87.43,7.34 87.83,7.69C88.23,8.04 89.14,8.90 89.85,9.59C90.56,10.29 91.71,11.37 92.40,12.00C93.67,13.15 95.20,14.61 95.94,15.36C96.17,15.59 96.94,16.30 97.65,16.95C98.36,17.60 99.15,18.34 99.40,18.61C99.91,19.16 100.34,19.42 100.60,19.32C100.70,19.28 102.02,18.04 103.55,16.55C105.08,15.07 106.78,13.41 107.34,12.87C107.89,12.32 109.93,10.31 111.85,8.40C113.78,6.48 115.49,4.86 115.64,4.80C115.84,4.73 118.73,4.69 125.03,4.69L134.14,4.68L134.28,4.87C134.49,5.15 134.35,5.61 133.93,5.99C133.52,6.36 132.11,7.66 130.60,9.07C130.08,9.55 129.40,10.20 129.10,10.50C128.79,10.80 127.85,11.70 127.00,12.50C126.15,13.30 124.87,14.51 124.16,15.20C122.27,17.01 121.54,17.70 120.78,18.36C120.42,18.69 119.16,19.87 117.98,20.99C114.95,23.88 112.97,25.76 112.05,26.60C111.61,27.00 111.01,27.55 110.72,27.81C109.89,28.58 109.92,28.66 111.94,30.45C112.31,30.78 113.06,31.48 113.59,32.00C114.13,32.52 115.24,33.58 116.06,34.35C116.88,35.12 118.05,36.22 118.65,36.80C119.25,37.38 120.04,38.12 120.40,38.45C120.76,38.78 121.95,39.91 123.05,40.96C124.15,42.01 125.63,43.41 126.35,44.07C127.07,44.72 128.08,45.68 128.60,46.19C129.12,46.71 130.05,47.58 130.65,48.14C131.25,48.70 132.34,49.73 133.07,50.44C133.80,51.15 134.52,51.80 134.68,51.90C135.27,52.26 135.74,53.16 135.50,53.45L135.38,53.60L125.57,53.60L115.76,53.60L115.24,53.34C114.76,53.10 114.17,52.56 111.63,50.10C111.13,49.60 110.16,48.70 109.48,48.08C108.80,47.46 107.89,46.59 107.45,46.15C107.01,45.72 106.07,44.82 105.35,44.16C104.63,43.50 103.87,42.78 103.65,42.56C103.11,42.01 101.83,40.80 100.18,39.27C99.15,38.32 98.74,38.00 98.55,38.00C98.35,38.00 98.07,38.22 97.42,38.88C96.94,39.37 95.29,40.98 93.75,42.46C92.21,43.94 90.09,45.99 89.05,47.01C84.61,51.35 82.62,53.20 82.19,53.39L81.75,53.58L72.73,53.58C66.38,53.58 63.69,53.55 63.61,53.47Z"/></svg>';
+}
+function applySettings() {
+  if (window.__apIdx) window.__apIdx.ok = false;
+  const s = DATA.settings;
+  document.title = 'Central de Ajuda — ' + s.company;
+  const nm = String(s.company || '').trim();
+  const el = document.querySelector('.logo-name');
+  const m = nm.match(/^NX\s+(.+)$/i);
+  el.innerHTML = m ? apNxSvg('logo-nx') : esc(nm);
+  el.setAttribute('aria-label', nm);
+  document.querySelector('.logo-sub').textContent = s.subtitle;
+  document.querySelectorAll('a[href^="mailto"]').forEach(a => { a.href = 'mailto:' + s.email; });
+  ['--brand', '--brand-dark', '--brand-bg'].forEach(v => document.documentElement.style.removeProperty(v));
+}
+function courseAccent(c) { return '#0756ff'; }
+
+// card de um treinamento (mesmo card das aulas do Agente Pronto)
+function cursoCardHtml(c, idx) {
+  const st = courseStats(c);
+  const pos = allCourses().indexOf(c) + 1;
+  const n = apNum(pos > 0 ? pos : (idx || 0) + 1);
+  const terminou = st.total && st.done === st.total;
+  const btn = terminou ? 'Rever treinamento' : (st.done ? 'Continuar' : 'Começar treinamento');
+  const eyebrow = (c.featured && c.badge ? c.badge : 'Treinamento ' + n) + ' · ' + plural(st.total, 'aula', 'aulas');
+  return '<button class="ap-lcard' + (c.featured ? ' feat' : '') + (terminou ? ' done' : '') + '" onclick="openCourse(\'' + c.id + '\')">' +
+    apCoverHtml('TREINAMENTO ' + n, courseTitle(c), [courseIcon(c), 'play', 'circle-check'], c.featured ? 'v-a' : '', c.cover) +
+    '<div class="ap-lc-body">' +
+      '<span class="ap-eyebrow">' + esc(eyebrow) + '</span>' +
+      '<h3>' + esc(courseTitle(c)) + '</h3>' +
+      (st.done && !terminou ? '<div class="ap-lc-prog"><div class="ap-bar"><i style="width:' + st.pct + '%"></i></div>' + st.done + '/' + st.total + '</div>' : '') +
+      '<span class="ap-btn-s">' + btn + ' <b>→</b></span>' +
+    '</div></button>';
+}
+
+// cards da Central de Ajuda (um por grupo do menu)
+function apRootOf(sec) {
+  let cur = sec, guard = 0;
+  while (cur && cur.parentId && guard++ < 50) cur = DATA.sections.find(s => s.id === cur.parentId);
+  return cur;
+}
+function centralCardsHtml() {
+  const roots = childSections(null);
+  let html = '';
+  GROUP_ORDER.forEach(grp => {
+    const grpRoots = roots.filter(s => (s.group || 'geral') === grp);
+    if (!grpRoots.length) return;
+    const label = GROUP_LABELS[grp] || 'Visão geral';
+    const total = DATA.sections.filter(s => { const r = apRootOf(s); return r && (r.group || 'geral') === grp; }).length;
+    const nomes = grpRoots.map(s => cleanName(s.name));
+    const resumo = nomes.slice(0, 3).join(' · ') + (nomes.length > 3 ? ' e mais ' + (nomes.length - 3) : '');
+    const alvo = grp === 'geral' ? introSecId() : grpRoots[0].id;
+    html += '<button class="ap-lcard" onclick="navigateTo(\'' + alvo + '\')">' +
+      apCoverHtml('CENTRAL', label, grpRoots.slice(0, 3).map(s => iconFor(s.name)), 'v-t') +
+      '<div class="ap-lc-body">' +
+        '<span class="ap-eyebrow">' + plural(total, 'página', 'páginas') + '</span>' +
+        '<h3>' + esc(label) + '</h3>' +
+        '<p>' + esc(resumo) + '</p>' +
+        '<span class="ap-btn-s">Abrir <b>→</b></span>' +
+      '</div></button>';
+  });
+  return html;
+}
+
+function faixaCentralHtml() {
+  return '<div class="ap-help"><span class="ap-hi">' + svgIcon('message-circle') + '</span>' +
+    '<div class="ap-help-tx"><b>Precisa de uma resposta rápida?</b>' +
+      '<p>A Central de Ajuda tem o passo a passo escrito de cada tela do sistema. Se não resolver, fale com o <b>Suporte</b> no WhatsApp.</p></div>' +
+    '<div class="ap-help-acts"><button class="ap-pbtn sm" onclick="goCentral()">Abrir a Central de Ajuda →</button>' +
+    '<a class="ap-cta sm js-suporte" href="' + apSuporteUrl() + '" target="_blank" rel="noopener" onclick="this.href=apSuporteUrl()">Falar com o suporte</a></div>' +
+    '</div>';
+}
+
+// ── home: área do aluno ──
+function renderTreinamentosIndex() {
+  const list = allCourses();
+  const s = DATA.settings;
+  const passo = proximoPasso();
+  const geral = progressoGeral();
+  const destaque = cursoDestaque();
+
+  let html = '<main class="ap-home">' +
+    '<div class="ap-badge">' + apSparkSvg() + '<span>' + esc(s.trLbl || 'Comece por aqui') + '</span></div>' +
+    '<h1 class="ap-hero-t">' + (s.trTitle ? apBoxTitle(s.trTitle, s.company) : 'Aprenda a usar a <em class="ap-box ap-box-nx">' + apNxSvg('ap-nx') + '</em>') + '</h1>' +
+    '<p class="ap-hero-sub">' + esc(s.trSub || 'Vídeos curtos, na ordem certa, do primeiro acesso até a ferramenta rodando. Marque cada aula como concluída, o seu progresso fica salvo neste navegador.') + '</p>';
+
+  html += '<div class="ap-acts">';
+  if (passo) {
+    html += '<button class="ap-cta" onclick="openLesson(\'' + passo.course.id + '\',\'' + passo.lesson.id + '\')">▶ ' +
+            esc(s.trCta || (passo.retomar ? 'Continuar de onde parei' : 'Começar agora')) +
+            ' · ' + esc(passo.lesson.title) + '</button>';
+  }
+  html += '<button class="ap-pbtn" onclick="goCentral()">Central de Ajuda</button></div>';
+
+  if (geral.total) {
+    html += '<div class="ap-prog"><div class="ap-prog-l"><span>Seu progresso</span><b>' + geral.done + ' de ' + geral.total + ' aulas</b></div>' +
+            '<div class="ap-bar"><i style="width:' + geral.pct + '%"></i></div></div>';
+  }
+
+  if (isAdmin()) {
+    html += '<div class="admin-edit-bar"><button class="edit-pencil" onclick="openCourseFormInline()">➕ Novo treinamento</button></div>';
+  }
+
+  if (!list.length) {
+    html += '<div class="tr-empty" style="margin-top:40px">Nenhum treinamento publicado ainda.' +
+            (isAdmin() ? '<br>Clique em <strong>Novo treinamento</strong> para criar o primeiro.' : '') + '</div>';
+  } else {
+    const ordem = destaque ? [destaque].concat(list.filter(c => c !== destaque)) : list;
+    html += '<div class="ap-grid">' + ordem.map(c => cursoCardHtml(c)).join('') + '</div>';
+  }
+
+  const cards = centralCardsHtml();
+  if (cards) {
+    html += '<h2 class="ap-sec-t">Central de <em class="ap-box">Ajuda</em></h2>' +
+            '<p class="ap-sec-sub">O passo a passo escrito de cada tela do sistema, organizado por área.</p>' +
+            '<div class="ap-grid">' + cards + '</div>';
+  }
+
+  html += faixaCentralHtml() + '</main>' + apFooterHtml();
+
+  document.getElementById('mainContent').innerHTML = html;
+  enhanceContent();
+  window.scrollTo(0, 0);
+}
+
+// ── aula ──
+function renderLessonPage() {
+  const c = courseById(currentCourse);
+  const l = c ? lessonById(c, currentLesson) : null;
+  if (!c) { currentView = 'treinamentos'; currentCourse = null; currentLesson = null; renderTreinamentosIndex(); return; }
+  if (!l) { currentView = 'course'; currentLesson = null; renderCoursePage(); return; }
+
+  const mod = moduleOfLesson(c, l.id);
+  const nb = lessonNeighbors(c, l.id);
+  const st = courseStats(c);
+  const done = isDone(l.id);
+
+  let html = '<div class="ap-lp">';
+  html += '<div class="ap-topnav">' +
+            '<button class="ap-pbtn sm" onclick="goTreinamentos()">← Todos os treinamentos</button>' +
+            '<span class="ap-count">' + st.done + ' de ' + plural(st.total, 'aula concluída', 'aulas concluídas') + '</span>' +
+          '</div>';
+
+  html += '<div class="ap-lhero">' +
+            '<span class="ap-lpill">Aula ' + apNum(nb.index + 1) + ' de ' + apNum(nb.total) + (l.duration ? ' · ' + esc(l.duration) : '') + '</span>' +
+            '<h1 class="lesson-title-ap">' + apBoxTitle(l.title) + '</h1>' +
+            '<p>' + esc(courseTitle(c)) + (mod && mod.name ? ' · ' + esc(mod.name) : '') + '</p>' +
+          '</div>';
+
+  const video = lessonVideoHtml(l);
+  if (video) html += '<div class="ap-video">' + video + '</div>';
+
+  if (isAdmin()) {
+    html += '<div class="admin-edit-bar"><button class="edit-pencil" onclick="editLessonInline(\'' + c.id + '\',\'' + (mod ? mod.id : '') + '\',\'' + l.id + '\')">✏️ Editar aula</button></div>';
+  }
+  if (l.body) html += '<div class="ap-leadcard lesson-body">' + l.body + '</div>';
+  html += materialsHtml(l);
+
+  html += '<div class="ap-finish"><div>';
+  if (!done) {
+    html += '<b>Terminou esta aula?</b><p>Marque como concluída para guardar o seu progresso' + (nb.next ? ' e seguir para a próxima.' : '.') + '</p></div>' +
+            '<div class="ap-finish-acts"><button class="ap-cta" onclick="completeAndNext(\'' + c.id + '\',\'' + l.id + '\')">✓ ' +
+            (nb.next ? 'Concluir e avançar' : 'Marcar como concluída') + '</button></div>';
+  } else {
+    html += '<b>Aula concluída</b><p>' + st.done + ' de ' + plural(st.total, 'aula concluída', 'aulas concluídas') + ' neste treinamento.</p></div>' +
+            '<div class="ap-finish-acts"><button class="ap-cta" aria-pressed="true" onclick="toggleLessonDone(\'' + l.id + '\')">✓ Concluída — desmarcar</button>' +
+            (nb.next ? '<button class="ap-cta" onclick="openLesson(\'' + c.id + '\',\'' + nb.next.id + '\')">Próxima aula →</button>' : '') +
+            '</div>';
+  }
+  html += '</div>';
+
+  if (nb.prev || nb.next) {
+    html += '<div class="ap-pn">';
+    html += nb.prev
+      ? '<button class="ap-pn-a" onclick="openLesson(\'' + c.id + '\',\'' + nb.prev.id + '\')"><small>← Anterior</small><b>' + esc(nb.prev.title) + '</b></button>'
+      : '<span class="ap-pn-a empty"></span>';
+    html += nb.next
+      ? '<button class="ap-pn-a nx" onclick="openLesson(\'' + c.id + '\',\'' + nb.next.id + '\')"><small>Próxima →</small><b>' + esc(nb.next.title) + '</b></button>'
+      : '<span class="ap-pn-a empty"></span>';
+    html += '</div>';
+  }
+
+  html += playlistHtml(c, l.id);
+  html += '</div>' + apFooterHtml();
+
+  document.getElementById('mainContent').innerHTML = html;
+  enhanceContent();
+  window.scrollTo(0, 0);
+  const pl = document.getElementById('playlist');
+  if (pl) pl.classList.add('closed');
+  // deixa a aula atual visível na coluna da esquerda
+  setTimeout(() => { const at = document.querySelector('.sb-lesson.active'); if (at && at.scrollIntoView) at.scrollIntoView({ block: 'center' }); }, 0);
+}
+
+// ═══════════════════════════════════════════
+// BUSCA — sugestões, relevância, trecho, teclado e "não encontrou"
+// ═══════════════════════════════════════════
+function apNorm(s) {
+  return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, ' ').trim();
+}
+// índice montado uma vez por versão do conteúdo (refeito a cada render)
+// texto puro do HTML, com &gt; &amp; &nbsp; etc. já convertidos (senão aparecem crus no trecho da busca)
+function apTexto(html) {
+  const semTags = String(html || '').replace(/<[^>]+>/g, ' ');
+  try {
+    const el = window.__apTA || (window.__apTA = document.createElement('textarea'));
+    el.innerHTML = semTags;
+    return el.value.replace(/\s+/g, ' ').trim();
+  } catch (e) { return semTags.replace(/\s+/g, ' ').trim(); }
+}
+function apSearchIndex() {
+  if (window.__apIdx && window.__apIdx.data === DATA && window.__apIdx.ok) return window.__apIdx.items;
+  const items = [];
+  DATA.sections.forEach(s => {
+    if (s.id === 'intro') return;
+    const corpo = apTexto(s.body || '') + ' ' + (s.desc || '');
+    items.push({ kind: 'sec', id: s.id, title: cleanName(s.name), cat: secGroupLabel(s), t: apNorm(cleanName(s.name)), g: '', b: apNorm(corpo), raw: corpo });
+  });
+  const secMap = {};
+  DATA.sections.forEach(s => { secMap[s.id] = cleanName(s.name); });
+  DATA.faqs.forEach(f => {
+    const corpo = apTexto(f.a || '');
+    items.push({ kind: 'faq', id: f.id, title: cleanName(f.q), cat: secMap[f.secId] || 'Pergunta', t: apNorm(cleanName(f.q)), g: apNorm(f.tags || ''), b: apNorm(corpo), raw: corpo });
+  });
+  allCourses().forEach(c => {
+    items.push({ kind: 'course', courseId: c.id, title: courseTitle(c), cat: 'Treinamento · ' + plural(courseLessons(c).length, 'aula', 'aulas'), t: apNorm(courseTitle(c)), g: '', b: apNorm(c.desc || ''), raw: c.desc || '' });
+    courseLessons(c).forEach(x => {
+      const l = x.lesson; const corpo = apTexto(l.body || '');
+      items.push({ kind: 'lesson', id: l.id, courseId: c.id, title: l.title, cat: 'Aula · ' + courseTitle(c), t: apNorm(l.title), g: '', b: apNorm(corpo), raw: corpo });
+    });
+  });
+  window.__apIdx = { data: DATA, ok: true, items };
+  return items;
+}
+function apSearchGo(h) {
+  return h.kind === 'lesson' ? "openLesson('" + h.courseId + "','" + h.id + "')"
+       : h.kind === 'course' ? "openCourse('" + h.courseId + "')"
+       : h.kind === 'sec' ? "jumpToSec('" + h.id + "')"
+       : "jumpToFaq('" + h.id + "')";
+}
+function apSearchIcon(kind) {
+  return svgIcon(kind === 'lesson' || kind === 'course' ? 'play' : kind === 'faq' ? 'circle-help' : 'file-text');
+}
+// trecho do texto em volta da primeira palavra encontrada
+function apSnippet(raw, words) {
+  const n = apNorm(raw);
+  let pos = -1;
+  words.forEach(w => { const p = n.indexOf(w); if (p >= 0 && (pos < 0 || p < pos)) pos = p; });
+  if (pos < 0) return '';
+  const txt = String(raw).replace(/\s+/g, ' ').trim();
+  const ini = Math.max(0, pos - 40);
+  return (ini > 0 ? '…' : '') + txt.slice(ini, ini + 120).trim() + (ini + 120 < txt.length ? '…' : '');
+}
+function apMarca(texto, words) {
+  // marca as palavras ignorando acento: compara pela versão normalizada, letra a letra
+  const t = String(texto); const n = apNorm(t);
+  if (n.length !== t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, ' ').length) return esc(t);
+  const on = new Array(t.length).fill(false);
+  words.forEach(w => { let p = 0; while (w && (p = n.indexOf(w, p)) >= 0) { for (let i = p; i < p + w.length; i++) on[i] = true; p += w.length; } });
+  let out = '', aberto = false;
+  for (let i = 0; i < t.length; i++) {
+    if (on[i] && !aberto) { out += '<mark>'; aberto = true; }
+    if (!on[i] && aberto) { out += '</mark>'; aberto = false; }
+    out += esc(t[i]);
+  }
+  return out + (aberto ? '</mark>' : '');
+}
+function apPosicionaBusca(drop) {
+  const box = document.querySelector('.hdr-search');
+  if (!box || window.matchMedia('(max-width:900px)').matches) { drop.style.left = drop.style.width = drop.style.top = ''; return; }
+  const r = box.getBoundingClientRect();
+  drop.style.left = Math.max(10, r.left) + 'px';
+  drop.style.width = Math.max(r.width, 460) + 'px';
+  drop.style.top = (r.bottom + 8) + 'px';
+}
+// sugestões que aparecem ao clicar na busca, antes de digitar
+function apSugestoesHtml() {
+  const sugestoes = [
+    ['Primeiros passos', 'rocket'],
+    ['Acesso e senha', 'lock'],
+    ['Cadastro de números', 'smartphone'],
+    ['Atendimento', 'headset'],
+    ['Gestão e relatórios', 'chart-column']
+  ];
+  return '<div class="sd-hdr">Sugestões de pesquisa</div>' +
+    sugestoes.map(([t, ic]) =>
+      '<div class="sd-item sd-sug" onclick="apBuscaSugestao(\'' + t + '\')"><span class="sd-ic">' + svgIcon(ic) + '</span>' +
+      '<div class="sd-tx"><div class="sd-q">' + esc(t) + '</div></div><span class="sd-go">' + svgIcon('search') + '</span></div>'
+    ).join('') +
+    '<div class="sd-dica">Ou digite o que você precisa, por exemplo: <b>conectar whatsapp</b>, <b>filas</b>, <b>chatbot</b>.</div>';
+}
+function apBuscaSugestao(t) {
+  const inp = document.getElementById('searchInput');
+  inp.value = t;
+  doSearch(t);
+  inp.focus();
+}
+function doSearch(val) {
+  const drop = document.getElementById('searchDrop');
+  apPosicionaBusca(drop);
+  const q = apNorm(val);
+  drop.style.display = 'block';
+  window.__apSel = -1;
+  if (q.length < 2) { drop.innerHTML = apSugestoesHtml(); return; }
+
+  const pequenas = /^(de|da|do|das|dos|e|a|o|as|os|na|no|em|um|uma|para|pra|com|como|que)$/;
+  let words = q.split(' ').filter(w => w && !pequenas.test(w));
+  if (!words.length) words = q.split(' ').filter(Boolean);
+
+  const hits = [];
+  apSearchIndex().forEach(it => {
+    let score = 0;
+    for (const w of words) {
+      let s = 0;
+      if (it.t.startsWith(w)) s = 40;
+      else if ((' ' + it.t).includes(' ' + w)) s = 30;
+      else if (it.t.includes(w)) s = 20;
+      else if (it.g.includes(w)) s = 14;
+      else if (it.b.includes(w)) s = 4;
+      if (!s) return;               // todas as palavras precisam aparecer
+      score += s;
+    }
+    if (it.t.includes(q)) score += 30;                    // frase inteira no título
+    else if (it.b.includes(q) && words.length > 1) score += 8;
+    if (it.kind === 'course' || it.kind === 'lesson') score += 3;
+    hits.push({ it, score, noTitulo: words.every(w => it.t.includes(w) || it.g.includes(w)) });
+  });
+  hits.sort((a, b) => b.score - a.score || a.it.title.length - b.it.title.length);
+  const top = hits.slice(0, 8);
+
+  if (!top.length) {
+    const msg = 'Olá! Vim pela Central de Ajuda da NX e não encontrei o que procurava: "' + String(val).trim() + '".';
+    const wa = 'https://wa.me/5548936180186?text=' + encodeURIComponent(msg);
+    drop.innerHTML = '<div class="sd-none"><div class="sd-none-ic">' + svgIcon('search') + '</div>' +
+      '<b>Não encontramos nada para "' + esc(String(val).trim()) + '"</b>' +
+      '<p>Tente outra palavra ou um termo mais curto. Se preferir, o nosso suporte te ajuda pelo WhatsApp.</p>' +
+      '<a class="ap-cta sm" href="' + wa + '" target="_blank" rel="noopener">' + svgIcon('message-circle') + ' Falar com o suporte</a></div>';
+    return;
+  }
+  drop.innerHTML = '<div class="sd-hdr">' + plural(hits.length, 'resultado', 'resultados') + ' para "' + esc(String(val).trim()) + '"' +
+      (hits.length > top.length ? ' · mostrando os ' + top.length + ' mais relevantes' : '') + '</div>' +
+    top.map(h => {
+      const snip = h.noTitulo ? '' : apSnippet(h.it.raw, words);
+      return '<div class="sd-item" onclick="' + apSearchGo(h.it) + ';closeSearchDrop()"><span class="sd-ic">' + apSearchIcon(h.it.kind) + '</span>' +
+        '<div class="sd-tx"><div class="sd-q">' + apMarca(h.it.title, words) + '</div>' +
+        (snip ? '<div class="sd-snip">' + apMarca(snip, words) + '</div>' : '') +
+        '<div class="sd-cat">' + esc(h.it.cat) + '</div></div></div>';
+    }).join('') +
+    '<div class="sd-foot">Não é isso? <a href="https://wa.me/5548936180186?text=' +
+      encodeURIComponent('Olá! Vim pela Central de Ajuda da NX e procurei por: "' + String(val).trim() + '".') +
+      '" target="_blank" rel="noopener">Fale com o suporte no WhatsApp</a></div>';
+}
+// setas ↑ ↓ e Enter dentro da busca
+function apSearchKey(e) {
+  const drop = document.getElementById('searchDrop');
+  if (e.key === 'Escape') { drop.style.display = 'none'; e.target.blur(); return; }
+  const itens = [...drop.querySelectorAll('.sd-item')];
+  if (!itens.length || drop.style.display === 'none') return;
+  let i = typeof window.__apSel === 'number' ? window.__apSel : -1;
+  if (e.key === 'ArrowDown') { e.preventDefault(); i = Math.min(itens.length - 1, i + 1); }
+  else if (e.key === 'ArrowUp') { e.preventDefault(); i = Math.max(0, i - 1); }
+  else if (e.key === 'Enter') { e.preventDefault(); (itens[i >= 0 ? i : 0]).click(); return; }
+  else return;
+  window.__apSel = i;
+  itens.forEach((el, k) => el.classList.toggle('on', k === i));
+  itens[i].scrollIntoView({ block: 'nearest' });
+}
+
+// ═══════════════════════════════════════════
+// ENDEREÇOS CURTOS
+//   aula:        /aula/cadastro-gerenciamento-usuarios
+//   treinamento: /curso/primeiros-passos-nx
+//   página:      /conectar-canal   ·   pergunta: /pagina/pergunta
+// Os endereços antigos (com o nome inteiro) continuam funcionando
+// e são trocados pelo curto na barra do navegador.
+// ═══════════════════════════════════════════
+function apSlugCurto(txt, n) {
+  const pequenas = /^(e|de|da|do|das|dos|na|no|nas|nos|a|o|as|os|em|um|uma|uns|umas|para|pra|com|como|que|ao|aos|por|pelo|pela|seu|sua|seus|suas|se|ou)$/;
+  // barra, vírgula, parênteses etc. viram separador ("Filas/Setores" -> filas-setores)
+  return slugify(String(txt || '').replace(/[\/|,.;:()+&]+/g, ' ')).split('-').filter(x => x && !pequenas.test(x)).slice(0, n).join('-');
+}
+// opções do mais curto ao mais longo — usa a primeira que não estiver em uso
+function apSlugOpcoes(txt) {
+  const ops = [];
+  [3, 4, 5].forEach(n => {
+    let s = apSlugCurto(txt, n);
+    if (s.length > 34) s = s.slice(0, 34).replace(/-[^-]*$/, '');
+    if (s && !ops.includes(s)) ops.push(s);
+  });
+  const full = slugify(txt).slice(0, 60).replace(/-+$/, '');
+  if (full && !ops.includes(full)) ops.push(full);
+  return ops;
+}
+function apEscolheSlug(ops, used, reserva) {
+  for (const o of ops) if (o && !used.has(o)) { used.add(o); return o; }
+  const base = ops[0] || reserva; let n = 2;
+  while (used.has(base + '-' + n)) n++;
+  used.add(base + '-' + n); return base + '-' + n;
+}
+// endereço do jeito antigo (nome inteiro), só para os links antigos continuarem abrindo
+function apSlugAntigo(custom, txt, id, used, corta) {
+  let base = (custom && slugify(custom)) || slugify(txt) || id;
+  if (corta) base = base.slice(0, 60).replace(/-+$/, '');
+  let s = base, n = 2;
+  while (used.has(s)) { s = base + '-' + n; n++; }
+  used.add(s); return s;
+}
+function buildSlugs() {
+  SEC_SLUG = {}; FAQ_SLUG = {}; SEC_BY_SLUG = {}; FAQ_BY_SLUG = {};
+  const reservados = ['aula', 'curso', 'treinamentos', 'trilhas', 'central-de-ajuda', 'privacidade', 'politica-de-privacidade', 'assets', 'api', 'favicon.ico'];
+  const used = new Set(reservados);
+  // quem tem endereço escolhido no Admin vem primeiro
+  DATA.sections.filter(s => s.slug).concat(DATA.sections.filter(s => !s.slug)).forEach(s => {
+    const slug = apEscolheSlug(s.slug ? [slugify(s.slug)] : apSlugOpcoes(cleanName(s.name)), used, s.id);
+    SEC_SLUG[s.id] = slug; SEC_BY_SLUG[slug] = s.id;
+  });
+  const antigos = new Set();
+  DATA.sections.forEach(s => {
+    const old = apSlugAntigo(s.slug, s.name, s.id, antigos, false);
+    if (!SEC_BY_SLUG[old]) SEC_BY_SLUG[old] = s.id;
+  });
+  const usedFaq = {}, oldFaq = {};
+  DATA.faqs.forEach(f => {
+    if (!usedFaq[f.secId]) { usedFaq[f.secId] = new Set(); oldFaq[f.secId] = new Set(); }
+    const slug = apEscolheSlug(f.slug ? [slugify(f.slug)] : apSlugOpcoes(cleanName(f.q)), usedFaq[f.secId], f.id);
+    FAQ_SLUG[f.id] = slug; FAQ_BY_SLUG[f.secId + '/' + slug] = f.id;
+  });
+  DATA.faqs.forEach(f => {
+    const old = apSlugAntigo(f.slug, f.q, f.id, oldFaq[f.secId], true);
+    if (!FAQ_BY_SLUG[f.secId + '/' + old]) FAQ_BY_SLUG[f.secId + '/' + old] = f.id;
+  });
+  buildCourseSlugs();
+}
+function buildCourseSlugs() {
+  COURSE_SLUG = {}; COURSE_BY_SLUG = {}; LESSON_SLUG = {}; LESSON_BY_SLUG = {};
+  window.AP_AULA = {};
+  const usedC = new Set(), usedL = new Set(), oldC = new Set();
+  const cursos = DATA.courses || [];
+  cursos.forEach(c => {
+    const slug = apEscolheSlug(c.slug ? [slugify(c.slug)] : apSlugOpcoes(courseTitle(c)), usedC, c.id);
+    COURSE_SLUG[c.id] = slug; COURSE_BY_SLUG[slug] = c.id;
+  });
+  cursos.forEach(c => {
+    // nome antigo do treinamento continua valendo em /treinamentos/...
+    const old = apSlugAntigo(c.slug, c.name, c.id, oldC, false);
+    if (!COURSE_BY_SLUG[old]) COURSE_BY_SLUG[old] = c.id;
+    const oldL = new Set();
+    courseLessons(c).forEach(x => {
+      const l = x.lesson;
+      // aula: endereço único no site inteiro, sem o nome do treinamento
+      const s = apEscolheSlug(l.slug ? [slugify(l.slug)] : apSlugOpcoes(l.title), usedL, l.id);
+      LESSON_SLUG[l.id] = s; window.AP_AULA[s] = { courseId: c.id, lessonId: l.id };
+      LESSON_BY_SLUG[c.id + '/' + s] = l.id;
+      const o = apSlugAntigo(l.slug, l.title, l.id, oldL, true);
+      if (!LESSON_BY_SLUG[c.id + '/' + o]) LESSON_BY_SLUG[c.id + '/' + o] = l.id;
+    });
+  });
+}
+function urlForCourse(id) { return '/curso/' + (COURSE_SLUG[id] || id); }
+function urlForLesson(courseId, lessonId) { return '/aula/' + (LESSON_SLUG[lessonId] || lessonId); }
+function resolvePath(pathname) {
+  const parts = decodeURIComponent(pathname || '/').replace(/^\/+|\/+$/g, '').split('/').filter(Boolean);
+  if (parts.length === 0) return temTreinamentos() ? { view: 'treinamentos' } : { view: 'sec', secId: introSecId() };
+  if (parts[0] === 'central-de-ajuda' && !parts[1]) return { view: 'sec', secId: introSecId() };
+  if (parts[0] === 'aula' && parts[1]) {
+    const a = (window.AP_AULA || {})[parts[1]];
+    return a ? { view: 'lesson', courseId: a.courseId, lessonId: a.lessonId } : { view: 'treinamentos' };
+  }
+  if (parts[0] === 'curso' && parts[1]) {
+    const courseId = COURSE_BY_SLUG[parts[1]];
+    return courseId ? { view: 'course', courseId } : { view: 'treinamentos' };
+  }
+  // endereços antigos: /treinamentos/curso/aula (e /trilhas, nome mais antigo ainda)
+  if (parts[0] === 'treinamentos' || parts[0] === 'trilhas') {
+    if (!parts[1]) return { view: 'treinamentos' };
+    const courseId = COURSE_BY_SLUG[parts[1]];
+    if (!courseId) return { view: 'treinamentos' };
+    if (!parts[2]) return { view: 'course', courseId };
+    const lessonId = LESSON_BY_SLUG[courseId + '/' + parts[2]] || null;
+    return lessonId ? { view: 'lesson', courseId, lessonId } : { view: 'course', courseId };
+  }
+  const secId = SEC_BY_SLUG[parts[0]];
+  if (!secId) return { view: 'sec', secId: 'intro' };
+  let faqId = null;
+  if (parts[1]) faqId = FAQ_BY_SLUG[secId + '/' + parts[1]] || null;
+  return { view: 'sec', secId, faqId };
+}
+// troca um endereço antigo pelo curto na barra, sem recarregar
+function apCanonicalizar(r) {
+  try {
+    let url = null;
+    if (currentView === 'lesson' && currentCourse && currentLesson) url = urlForLesson(currentCourse, currentLesson);
+    else if (currentView === 'course' && currentCourse) url = urlForCourse(currentCourse);
+    else if (currentView === 'sec' && currentSec) url = (r && r.faqId) ? urlForFaq(r.faqId) : urlForSec(currentSec);
+    if (url && decodeURIComponent(location.pathname).replace(/\/+$/, '') !== url.replace(/\/+$/, '') && location.pathname !== '/') {
+      history.replaceState(history.state, '', url + location.search + location.hash);
+    }
+  } catch (e) {}
+}
+
 </script>
 <script>document.addEventListener('DOMContentLoaded',function(){try{hydrateIcons(document)}catch(e){}});</script>
 </body>

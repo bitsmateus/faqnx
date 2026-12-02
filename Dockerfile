@@ -8,6 +8,7 @@ RUN npm install --omit=dev
 
 # Copia o restante da aplicação
 COPY server.js index.html seed.json ./
+COPY assets ./assets
 
 EXPOSE 80
 CMD ["node", "server.js"]
